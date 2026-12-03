@@ -472,7 +472,7 @@ ezeket a szabályszegéseket elköveti ne háttal legyen a versenybírónak. -->
 **GEN-6.9.1**  
 Fogásos küzdelem és birkózás (megfogás/kontroll/dobás/földrevitel) kettő kategóriába oszthatóak. Első szintű bírkózásos akciók és kettes szintű bírkózásos akciók.
 
-### Egyes szintű (könnyű) bírkózó akciók
+### Egyes szintű (könnyű) birkózó akciók
 <span id="GEN-6.9.2"></span>  
 
 **GEN-6.9.2.1**  
@@ -482,7 +482,7 @@ Egyes szintű akciók minden párbajban engedélyezettek, a vívók külön bele
 Egyes szintű akciónak minősülnek a megfogás/kontroll teremtésére szolgáló akciók. Ezen akciókat a vívó a karjával tudja kizárólag végrehajtani.
 
 **GEN-6.9.2.3**
-Kizárólag az ellenfél kezének a manipulálása megengedett az Egyes szintű bírkózó akciókon belül. Az ellenfél fejének, testének, lábainak a manipulálása ezen a kategórián belül nem megengedett.
+Kizárólag az ellenfél kezének a manipulálása megengedett az Egyes szintű birkózó akciókon belül. Az ellenfél fejének, testének, lábainak a manipulálása ezen a kategórián belül nem megengedett.
 
 **GEN-6.9.2.4**
 A másik kezét csavarni, rántani vagy rángatni tilos. Kizárólag egyetlen kontrollált tolás, húzás vagy a kar lefogás általi akadályozás engedélyezett.
@@ -491,7 +491,7 @@ A másik kezét csavarni, rántani vagy rángatni tilos. Kizárólag egyetlen ko
 Az ellenfél pillanatnyilag hatástalanított pengéjének megfogása megengedett. Akkor ítélhető pont, ha a penge kézzeli megfogása futólagos, és azt azonnal követi egy fegyverrel adott találat. Ha a penge kézzeli megfogása következtében nem sikerül találatot elérni, a bíró megállítja az asszót, és nem ítél pontot. Ha a birkózást kezdeményező fél az ellenfél fegyverét előbb nem hatástalanítja, és találatot kap, az ellenfélnek kell pontot ítélni.  
 
 **GEN-6.9.2.6**
-Egyes szintű bírkózó akciókkal pontot elérni nem lehet, kizárólag a saját találat adásást, vagy az ellenféltől beérkező találat megakadályozását lehet könnyíteni velük. (Ezalól az egyetlen kivételek a lefegyverző akciók)
+Egyes szintű birkózó akciókkal pontot elérni nem lehet, kizárólag a saját találat adásást, vagy az ellenféltől beérkező találat megakadályozását lehet könnyíteni velük. (Ezalól az egyetlen kivételek a lefegyverző akciók)
 
 **GEN-6.9.2.7**
 A kar vagy fegyver kontrolljának pillanatában indulhat legkésőbb olyan találati akció, amely érvényesnek tekinthető. Amint a versenybíró észleli a kontrolláló akciót, ‘Állj’-t kell hívnia, a fegyverrel való találatnak ezalatt az időablaknak alatt kell születnie.  
@@ -504,17 +504,17 @@ A lefegyverzésért a legnagyobb megítélhető pontot kell megítélni a lefegy
 Ha a vívó az ellenfél beavatkozása nélkül elejti a fegyverét vagy elesik, a bíró ‘Állj’-t mond. Azt az (egyszerű, vagy az összetett akciót befejező mozdulattal) elért találatot, ami még azelőtt indult, hogy az ellenfél nyilvánvalóan elveszítette a fegyverét vagy elesett, érvényesnek kell minősíteni akkor is, ha csak azután érkezik be. A sportszerűség jegyében illetlenség új támadást kezdeményezni a fegyverét vesztett vagy földre került ellenféllel szemben, így ezért nem adható pont.  
 
 **GEN-6.9.2.10**
-Amennyiben csak Egyes szintű (könnyű) bírkózó akciók megengedettek a mérkőzésen a vívóknak a bírkózó akciójuk meg kell állítaniuk az első kontroll akció és azt közvetlen követő pengeakció után (annak sikerességétől függetlenül), abban az esetben is, amennyiben a versenybíró nem hívja azonnal a csörte végét. Amennyiben valamelyik fél nem állítja meg ezen estben a bírkózó akciójit, úgy a fegyelmi vétségek első csoportjába tartozó szabálytalanságot követ el és vele szemben a versenybíró a a [DIS-4.1.1]--[DIS-4.1.5], [DIS-4.1.9]--[DIS-4.1.10], [DIS-4.1.18] szakaszokban írt szakaszokban előírt büntetést alkalmazza.  
+Amennyiben csak Egyes szintű (könnyű) birkózó akciók megengedettek a mérkőzésen a vívóknak a birkózó akciójukat meg kell állítaniuk az első kontroll akció és azt közvetlen követő pengeakció után (annak sikerességétől függetlenül), abban az esetben is, amennyiben a versenybíró nem hívja azonnal a csörte végét. Amennyiben valamelyik fél nem állítja meg ezen esetben a birkózó akcióját, úgy a fegyelmi vétségek első csoportjába tartozó szabálytalanságot követ el és vele szemben a versenybíró a [DIS-4.1.1]--[DIS-4.1.5], [DIS-4.1.9]--[DIS-4.1.10], [DIS-4.1.18] szakaszokban előírt büntetést alkalmazza.  
 
-### Kettes szintű (nehéz) bírkózó akciók
+### Kettes szintű (nehéz) birkózó akciók
 <span id="GEN-6.9.3"></span>  
 
 **GEN-6.9.3.1**  
-Kettes szintű bírkózó akció egy mérkőzésen belül csak abban az esetben engedhető meg, **ha abba mindkét fél beleegyezett a mérkőzés megkezdése előtt**. Amennyiben az egyik fél nem vállalja a birkózást, annak okára nem kell magyarázatot adnia. Csapatmérkőzéseken a csapattagok egyénileg dönthetnek arról, hogy az adott ellenféllel vállalják-e a birkózást.  
+Kettes szintű birkózó akció egy mérkőzésen belül csak abban az esetben engedhető meg, **ha abba mindkét fél beleegyezett a mérkőzés megkezdése előtt**. Amennyiben az egyik fél nem vállalja a birkózást, annak okára nem kell magyarázatot adnia. Csapatmérkőzéseken a csapattagok egyénileg dönthetnek arról, hogy az adott ellenféllel vállalják-e a birkózást.  
 
 **GEN-6.9.3.2**  
-Kettes szintű (nehéz) bírkózó akciónak számít minden közelharci akció, amit nem fegyverrel hajtanak végre (kézzel/lábbal/fejjel/stb. végzett technikák, fogások, lefegyverzések, ütések), illetve amik fegyverrel a közvetlen találatadás helyett az ellenfél testrészeinek manipulálását szolgálják és nem esnek bele az Egyes szintű (könnyű) bírkózó akciók kategóriájába.  
-Amennyiben valamelyik ellenfél nem egyezett bele birkózásba a mérkőzésen, úgy bármilyen Kettes szintű birkózó akció kezdeményezője a fegyelmi vétségek első csoportjába tartozó szabálytalanságot követ el és vele szemben a versenybíró a a [DIS-4.1.1]--[DIS-4.1.5], [DIS-4.1.9]--[DIS-4.1.10], [DIS-4.1.18] szakaszokban írt szakaszokban előírt büntetést alkalmazza.  
+Kettes szintű (nehéz) birkózó akciónak számít minden közelharci akció, amit nem fegyverrel hajtanak végre (kézzel/lábbal/fejjel/stb. végzett technikák, fogások, lefegyverzések, ütések), illetve amik fegyverrel a közvetlen találatadás helyett az ellenfél testrészeinek manipulálását szolgálják és nem esnek bele az Egyes szintű (könnyű) birkózó akciók kategóriájába.  
+Amennyiben valamelyik ellenfél nem egyezett bele birkózásba a mérkőzésen, úgy bármilyen Kettes szintű birkózó akció kezdeményezője a fegyelmi vétségek első csoportjába tartozó szabálytalanságot követ el és vele szemben a versenybíró a [DIS-4.1.1]--[DIS-4.1.5], [DIS-4.1.9]--[DIS-4.1.10], [DIS-4.1.18] szakaszokban előírt büntetést alkalmazza.  
 
 **GEN-6.9.3.3**  
 A bíró megállíthatja a mérkőzést huzamosabb idejű sikertelen közelharc vagy birkózás után (ezt a bíró saját hatáskörében ítéli meg).  
