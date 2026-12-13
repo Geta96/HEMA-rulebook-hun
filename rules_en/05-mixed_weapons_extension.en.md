@@ -181,13 +181,13 @@ Note:
 **MIX-2.2.2**
 Weapons must be used in the condition/specification designed by the manufacturer. Altering their characteristics or making any modification that could affect the safe use of the weapon is not permitted.
 
-Illegally modified weapons:
-- with cut-off parts (for example, a shortened crossguard);
+Forbidden weapon modifications:
+- weapons with cut-off parts (for example, a shortened crossguard);
 - weapons fitted with glued-on or taped-on weights;
 - weapons modified or repaired with conspicuous subsequent welding;
 - any subsequent modification of the blade (thinning the blade with a rotary sander/grinder or by other means)
 
-Not considered an illegal modification:
+Not considered a forbidden modification:
 - using interchangeable parts of the weapon;
 - repairing or replacing the grip/handle (for example, with leather wrapping or cord wrapping);
 - repairing or sanding/grinding down rust or sharp, chipped edges/parts;

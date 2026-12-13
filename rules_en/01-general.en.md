@@ -229,7 +229,7 @@ Between jacket and trousers there must be no body surface lacking adequate prote
 #### Weapons  
 Each fencer is responsible for their own weapon. The weapon must be presented in proper condition at the competition: free of burrs and rust, and with any previous tip tape removed. Weapons are inspected by designated staff per the requirements below; if compliant, staff will tape the tip with a visible tape.
 
-Each weapon may be presented for official inspection once per competition, unless the inspector requests a repair before rejecting it; in that case, it may be presented again after repair. A weapon rejected or banned at inspection may not be resubmitted for approval, even after modification, or used again at that competition. Modifying a weapon's characteristics is illegal.
+Each weapon may be presented for official inspection once per competition, unless the inspector requests a repair before rejecting it; in that case, it may be presented again after repair. A weapon rejected or banned at inspection may not be resubmitted for approval, even after modification, or used again at that competition. Modifying a weapon's characteristics is prohibited and incurs a penalty corresponding to fourth-group offences if the weapon's characteristics are altered using heating or other dishonest methods in order to deceive the weapon inspector.
 
 Referees may still recheck weapons at any time for safety and ban weapons with significant damage. After a weapon is banned, the Referee may allow up to 5 minutes for replacement. If the fencer cannot comply within the time limit, they may not continue and may be excluded from the event.
 
@@ -410,7 +410,7 @@ Fencing at close quarters is permitted so long as the competitors can wield thei
 Body contact occurs when the two fencers come into contact with each other. If close quarters is not permitted, the Referee is obliged to stop the fight (cf. [GEN-6.6.1]–[GEN-6.6.2]; [GEN-6.10.2]).  
 
 **GEN-6.5.2**  
-It is forbidden intentionally to cause body contact to avoid being hit or to push the opponent, except where the fighters have approved the use of gripping and wrestling actions before the bout. In case of such an offence, the Referee applies first-group penalties (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]) and any hit scored by the fencer at fault is annulled.  
+It is forbidden intentionally to cause body contact to avoid being hit or to push the opponent off the piste, except where the fighters have approved the use of gripping and wrestling actions before the bout. In case of such an offence, the Referee applies first-group penalties (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]) and any hit scored by the fencer at fault is annulled.  
 
 **GEN-6.5.3**  
 A fencer does not transgress the basic conventions and is not penalised if, by a flèche attack or vigorous advance, they cause body contact even repeatedly, without brutality or violence (cf. [GEN-6.10.1]–[GEN-6.10.2]).  
@@ -486,7 +486,7 @@ Twisting, jerking, or yanking the opponent's hand is prohibited. Only a single c
 Grabbing the opponent's momentarily neutralised blade is permitted. A point may be awarded only if the blade grab is brief and is immediately followed by a hit with a weapon. If no hit is scored as a result of the blade grab, the Referee stops the bout without awarding a point. If the fencer initiating the grappling action has not first neutralised the opponent's weapon and is hit, the opponent is awarded the point.
 
 **GEN-6.9.2.6**
-Level One wrestling actions cannot score points; they may only facilitate the fencer's own hit or prevent a hit from the opponent. (The only exception from this is disarming actions.)
+Level One wrestling actions cannot score points; they may only facilitate the fencer's own hit or prevent a hit from the opponent. (The exception from this are disarming actions.)
 
 **GEN-6.9.2.7**
 A valid hitting action must be initiated no later than the moment the arm or weapon is controlled. As soon as the Referee observes the controlling action, they must call "Halt!"; the weapon hit must land within this time window.

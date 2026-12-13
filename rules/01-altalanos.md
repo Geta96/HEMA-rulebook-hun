@@ -233,7 +233,7 @@ testfelület. Javasolt a derékig érő vívónadrágok használata.
 #### Fegyverek  
 Minden vívó a saját fegyveréért felelős. Azt a versenyen megfelelő állapotban, sorja és rozsdamentesen, a hegyéről minden korábbi bandázst eltávolítva kell prezentálnia. A fegyvereket a tornán erre kijelölt személyzet ellenőrzi az alábbiakban meghatározott feltételeknek megfelelően, megfelelőség esetén annak hegyét a torna erre kijelölt személyzet bebandázsolja.
 
-Az adott versenyen minden fegyver egyszer mutatható be hivatalos fegyverellenőrzésre, kivéve, ha az ellenőr elutasítás előtt javítást kér; ilyen esetben a fegyver javítás után újra bemutatható. Az ellenőrzésen elutasított vagy kitiltott fegyver ugyanazon a versenyen módosítás után sem mutatható be újra engedélyeztetésre, és nem használható. A fegyver karakterisztikájának módosítása illegális.
+Az adott versenyen minden fegyver egyszer mutatható be hivatalos fegyverellenőrzésre, kivéve, ha az ellenőr elutasítás előtt javítást kér; ilyen esetben a fegyver javítás után újra bemutatható. Az ellenőrzésen elutasított vagy kitiltott fegyver ugyanazon a versenyen módosítás után sem mutatható be újra engedélyeztetésre, és nem használható. A fegyver karakterisztikájának módosítása tilos, és a vétségek negyedik csoportjának megfelelő büntetést von maga után, ha a fegyver jellemzőit felmelegítéssel vagy más tisztességtelen módokon megváltoztatják a fegyverellenőr megtévesztése céljából.
 
 Az egyes pástok vezető bírói a fegyvereket biztonsági okból továbbra is bármikor újra ellenőrizhetik, és nagyobb sérülés esetén kitilthatják a versenyről. A vívó fegyverének kitiltása után a bíró legfeljebb 5 percnyi időt hagyhat annak cseréjére. Ha a vívó nem tud ennek eleet tenni a fenti időkereten belül, akkor nem foytathatja a versenyzést, kizárásra kerülhet a versenyszámból.
 
@@ -417,7 +417,7 @@ A közelharc megengedhető mindaddig, amíg a vívók fegyverüket szabályosan 
 A testérintkezés az a helyzet, amikor a két vívó egymással érintkezésbe kerül. Ha a közelharc nem engedélyezett, ekkor a versenybíró a küzdelmet köteles megállítani (Vö. [GEN-6.6.1]--[GEN-6.6.2]; [GEN-6.10.2]).
 
 **GEN-6.5.2**  
-Tilos szándékosan testérintkezést okozni az ellenfél kitolása, fellökése céljából, kivéve abban az esetben, amikor a felek a meccs előtt a fogásos és birkózó akciók használatát jóváhagyták. Ilyen vétség esetén a versenybíró a [DIS-4.1.1]--[DIS-4.1.5], [DIS-4.1.9]--[DIS-4.1.10], [DIS-4.1.18] szakaszokban előírt, az első csoportba tartozó vétségekre vonatkozó büntetéseket alkalmazza és a vétkes vívó által esetleg adott találatot megsemmisíti.  
+Tilos szándékosan testérintkezést okozni az ellenfél pástelhagyásának kényszerítése, fellökése céljából, kivéve abban az esetben, amikor a felek a meccs előtt a fogásos és birkózó akciók használatát jóváhagyták. Ilyen vétség esetén a versenybíró a [DIS-4.1.1]--[DIS-4.1.5], [DIS-4.1.9]--[DIS-4.1.10], [DIS-4.1.18] szakaszokban előírt, az első csoportba tartozó vétségekre vonatkozó büntetéseket alkalmazza és a vétkes vívó által esetleg adott találatot megsemmisíti.  
 
 **GEN-6.5.3**  
 Testérintkezést okozni kézzel találat elkerülése, saját találat könnyítése vagy az ellenfél akadályozása céljából engedélyezett, amennyiben egy rövid és a szükségtelen erőszakot mellőző akció történik. A kézzel való akadályozás pillanatában legkésőbb meg kell indulnia a találatot szerző egyenes pengeakciónak, amely végrehajtására egy vívótempó áll rendelkezésre.
@@ -491,7 +491,7 @@ A másik kezét csavarni, rántani vagy rángatni tilos. Kizárólag egyetlen ko
 Az ellenfél pillanatnyilag hatástalanított pengéjének megfogása megengedett. Akkor ítélhető pont, ha a penge kézzeli megfogása futólagos, és azt azonnal követi egy fegyverrel adott találat. Ha a penge kézzeli megfogása következtében nem sikerül találatot elérni, a bíró megállítja az asszót, és nem ítél pontot. Ha a birkózást kezdeményező fél az ellenfél fegyverét előbb nem hatástalanítja, és találatot kap, az ellenfélnek kell pontot ítélni.  
 
 **GEN-6.9.2.6**
-Egyes szintű birkózó akciókkal pontot elérni nem lehet, kizárólag a saját találat adásást, vagy az ellenféltől beérkező találat megakadályozását lehet könnyíteni velük. (Ezalól az egyetlen kivételek a lefegyverző akciók)
+Egyes szintű birkózó akciókkal pontot elérni nem lehet, kizárólag a saját találat adásást, vagy az ellenféltől beérkező találat megakadályozását lehet könnyíteni velük. (Ezalól kivételek a lefegyverző akciók)
 
 **GEN-6.9.2.7**
 A kar vagy fegyver kontrolljának pillanatában indulhat legkésőbb olyan találati akció, amely érvényesnek tekinthető. Amint a versenybíró észleli a kontrolláló akciót, ‘Állj’-t kell hívnia, a fegyverrel való találatnak ezalatt az időablaknak alatt kell születnie.  
@@ -577,7 +577,7 @@ Az első kilépésnél a vívó figyelmeztetést kap.
 Minden, a mérkőzésen belüli további esetben a küzdőtér határvonalát túlhaladó versenyző találattal büntetendő (ellenfele a kiosztható legnagyobb pontot kapja), akkor is ha ténylegesen nem találták el.  
 
 **GEN-6.11.6**  
-semmilyen büntetéssel nem büntetendő az a vívó, aki valamelyik határvonalat nem szándékosan, hanem bármilyen váratlan esemény, baleset (például lökés) következtében lépi át.  
+Semmilyen büntetéssel nem büntetendő az a vívó, aki valamelyik határvonalat nem szándékosan, hanem bármilyen váratlan esemény, baleset (például lökés) következtében lépi át.  
 
 ### A küzdelem időtartama  
 <span id="GEN-6.12"></span>  

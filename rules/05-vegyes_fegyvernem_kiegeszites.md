@@ -181,13 +181,13 @@ Megjegyzés:
 **MIX-2.2.2**  
 A fegyverek gyártó által tervezett minőségükben kell használni. Karakterisztikájuk megváltoztatása vagy bármely olyan változtatás, amely a fegyver biztonságos használatát befolyásolhatja nem engedélyezett.
 
-Illegálisan módosított fegyverek:
-- levágott alkatrészekekkel (például rövidített keresztvas);
+Tiltottan módosított fegyverek:
+- fegyver levágott alkatrészekekkel (például rövidített keresztvas);
 - felragasztott vagy rászalagozott súlyokkal ellátott fegyverek;
 - látványos, utólagos hegesztéssel módosított, javított fegyverek;
 - a pengének bármilyen utólagos módosítása (penge körcsiszolóval vagy más módon történő vékonyítása)
 
-Nem minősül illegális módosításnak:
+Nem minősül tiltott módosításnak:
 - a fegyver cserélhető alkatrészeinek használata;
 - a markolat javítása vagy cseréje (például bőrözéssel, zsinórozással);
 - rozsda vagy éles, csorbult részek javítása, csiszolása;
