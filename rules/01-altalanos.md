@@ -472,72 +472,71 @@ ezeket a szabályszegéseket elköveti ne háttal legyen a versenybírónak. -->
 **GEN-6.9.1**  
 Fogásos küzdelem és birkózás (megfogás/kontroll/dobás/földrevitel) kettő kategóriába oszthatóak. Első szintű bírkózásos akciók és kettes szintű bírkózásos akciók.
 
-### Egyes szintű (könnyű) birkózó akciók
-<span id="GEN-6.9.2"></span>  
-
-**GEN-6.9.2.1**  
+**GEN-6.9.2**  
 Egyes szintű akciók minden párbajban engedélyezettek, a vívók külön beleegyezése nélkül.
 
-**GEN-6.9.2.2**  
+**GEN-6.9.3**  
+Kettes szintű birkózó akció egy mérkőzésen belül csak abban az esetben engedhető meg, **ha abba mindkét fél beleegyezett a mérkőzés megkezdése előtt**. Amennyiben az egyik fél nem vállalja a birkózást, annak okára nem kell magyarázatot adnia. Csapatmérkőzéseken a csapattagok egyénileg dönthetnek arról, hogy az adott ellenféllel vállalják-e a birkózást.  
+
+### Egyes szintű (könnyű) birkózó akciók
+<span id="GEN-6.9.4"></span>  
+
+**GEN-6.9.4.1**  
 Egyes szintű akciónak minősülnek a megfogás/kontroll teremtésére szolgáló akciók. Ezen akciókat a vívó a karjával tudja kizárólag végrehajtani.
 
-**GEN-6.9.2.3**
+**GEN-6.9.4.2**
 Kizárólag az ellenfél kezének a manipulálása megengedett az Egyes szintű birkózó akciókon belül. Az ellenfél fejének, testének, lábainak a manipulálása ezen a kategórián belül nem megengedett.
 
-**GEN-6.9.2.4**
+**GEN-6.9.4.3**
 A másik kezét csavarni, rántani vagy rángatni tilos. Kizárólag egyetlen kontrollált tolás, húzás vagy a kar lefogás általi akadályozás engedélyezett.
 
-**GEN-6.9.2.5**
-Az ellenfél pillanatnyilag hatástalanított pengéjének megfogása megengedett. Akkor ítélhető pont, ha a penge kézzeli megfogása futólagos, és azt azonnal követi egy fegyverrel adott találat. Ha a penge kézzeli megfogása következtében nem sikerül találatot elérni, a bíró megállítja az asszót, és nem ítél pontot. Ha a birkózást kezdeményező fél az ellenfél fegyverét előbb nem hatástalanítja, és találatot kap, az ellenfélnek kell pontot ítélni.  
+**GEN-6.9.4.4**
+Az ellenfél pillanatnyilag hatástalanított pengéjének megfogása megengedett. Akkor ítélhető pont, ha a penge kézzeli megfogása futólagos, és azt azonnal követi egy fegyverrel adott találat. Ha a penge kézzeli megfogása következtében nem sikerül találatot elérni, a bíró megállítja az asszót, és nem ítél pontot. Ha a birkózást kezdeményező fél az ellenfél fegyverét előbb nem hatástalanítja, és találatot kap, az ellenfélnek kell pontot ítélni. 
 
-**GEN-6.9.2.6**
+A kar vagy fegyver kontrolljának pillanatában indulhat legkésőbb olyan találati akció, amely érvényesnek tekinthető. A versenybíró az kontroll akció észlelésekor megállítja a küzdelmet, olyan akciókat amiket a küzdelem megállítása után intítottak, érvénytelenné kell nyilvánítani, ezek a fegyelmi vétségek első csoportjába tartoznak (az előtalálat észlelés és 'Állj!' kiadása alatt eltelt időben érvényes utántalálatok indíthatóak)
+
+**GEN-6.9.4.5**
 Egyes szintű birkózó akciókkal pontot elérni nem lehet, kizárólag a saját találat adásást, vagy az ellenféltől beérkező találat megakadályozását lehet könnyíteni velük. (Ezalól kivételek a lefegyverző akciók)
 
-**GEN-6.9.2.7**
-A kar vagy fegyver kontrolljának pillanatában indulhat legkésőbb olyan találati akció, amely érvényesnek tekinthető. Amint a versenybíró észleli a kontrolláló akciót, ‘Állj’-t kell hívnia, a fegyverrel való találatnak ezalatt az időablaknak alatt kell születnie.  
-
-**GEN-6.9.2.8**
+**GEN-6.9.4.6**
 A lefegyverzés (mely során az egyik vívó szándékos, célirányos közelharci akció eredményeképp elveszi az ellenfele fegyverét) érvényes pontszerzési mód, kivéve ha a lefegyverzett vívó azonnal (a bírói ‘Állj’ előtt) kontrolállja az ellenfél pengéjét és folytatni tudná a birkózást.  
-A lefegyverzésért a legnagyobb megítélhető pontot kell megítélni a lefegyverző vívónak, ebben az esetben nem kell találatot adni pengével a fegyvertelen vívónak.
+A sikeres lefegyverzésért az adott fegyvernemben egy akcióért megítélhető legmagasabb pontértéket kell megítélni a lefegyverzést végrehajtó vívónak, akkor is, ha utána nem adott találatot a lefegyverzett ellenfélnek.
 
-**GEN-6.9.2.9**
+**GEN-6.9.4.7**
 Ha a vívó az ellenfél beavatkozása nélkül elejti a fegyverét vagy elesik, a bíró ‘Állj’-t mond. Azt az (egyszerű, vagy az összetett akciót befejező mozdulattal) elért találatot, ami még azelőtt indult, hogy az ellenfél nyilvánvalóan elveszítette a fegyverét vagy elesett, érvényesnek kell minősíteni akkor is, ha csak azután érkezik be. A sportszerűség jegyében illetlenség új támadást kezdeményezni a fegyverét vesztett vagy földre került ellenféllel szemben, így ezért nem adható pont.  
 
-**GEN-6.9.2.10**
+**GEN-6.9.4.8**
 Amennyiben csak Egyes szintű (könnyű) birkózó akciók megengedettek a mérkőzésen a vívóknak a birkózó akciójukat meg kell állítaniuk az első kontroll akció és azt közvetlen követő pengeakció után (annak sikerességétől függetlenül), abban az esetben is, amennyiben a versenybíró nem hívja azonnal a csörte végét. Amennyiben valamelyik fél nem állítja meg ezen esetben a birkózó akcióját, úgy a fegyelmi vétségek első csoportjába tartozó szabálytalanságot követ el és vele szemben a versenybíró a [DIS-4.1.1]--[DIS-4.1.5], [DIS-4.1.9]--[DIS-4.1.10], [DIS-4.1.18] szakaszokban előírt büntetést alkalmazza.  
 
 ### Kettes szintű (nehéz) birkózó akciók
-<span id="GEN-6.9.3"></span>  
+<span id="GEN-6.9.5"></span>  
 
-**GEN-6.9.3.1**  
-Kettes szintű birkózó akció egy mérkőzésen belül csak abban az esetben engedhető meg, **ha abba mindkét fél beleegyezett a mérkőzés megkezdése előtt**. Amennyiben az egyik fél nem vállalja a birkózást, annak okára nem kell magyarázatot adnia. Csapatmérkőzéseken a csapattagok egyénileg dönthetnek arról, hogy az adott ellenféllel vállalják-e a birkózást.  
-
-**GEN-6.9.3.2**  
+**GEN-6.9.5.1**  
 Kettes szintű (nehéz) birkózó akciónak számít minden közelharci akció, amit nem fegyverrel hajtanak végre (kézzel/lábbal/fejjel/stb. végzett technikák, fogások, lefegyverzések, ütések), illetve amik fegyverrel a közvetlen találatadás helyett az ellenfél testrészeinek manipulálását szolgálják és nem esnek bele az Egyes szintű (könnyű) birkózó akciók kategóriájába.  
 Amennyiben valamelyik ellenfél nem egyezett bele birkózásba a mérkőzésen, úgy bármilyen Kettes szintű birkózó akció kezdeményezője a fegyelmi vétségek első csoportjába tartozó szabálytalanságot követ el és vele szemben a versenybíró a [DIS-4.1.1]--[DIS-4.1.5], [DIS-4.1.9]--[DIS-4.1.10], [DIS-4.1.18] szakaszokban előírt büntetést alkalmazza.  
 
-**GEN-6.9.3.3**  
+**GEN-6.9.5.2**  
 A bíró megállíthatja a mérkőzést huzamosabb idejű sikertelen közelharc vagy birkózás után (ezt a bíró saját hatáskörében ítéli meg).  
 
-**GEN-6.9.3.4**  
+**GEN-6.9.5.3**  
 Pontszerző Kettes szintű birkózó akciók:  
 
-**GEN-6.9.3.4.1**  
+**GEN-6.9.5.3.1**  
 Érvényes pontszerző kettes szintű birkózó akciókra az adott versenyen egyetlen találatra kiosztható legnagyobb pontszámot kell megítélni.
 
-**GEN-6.9.3.4.2**
+**GEN-6.9.5.3.2**
 Birkózófogással az ellenfél legalább egy lábának elemelése a talajról. (A dobásokat, földreviteleket NEM szabad befejezni.)  
 
-**GEN-6.9.3.4.3**
+**GEN-6.9.5.3.3**
 Fegyverrel vagy anélkül végrehajtott birkózófogások, amelyek a vívó mozgását, szabadulását megakadályozzák. A kontrolláló helyzet létrejöttét és érvényességét a versenybíró ítéli meg: amikor a versenybíró saját hatáskörében úgy ítéli, hogy a kontrollálás/dominancia követelményei teljesültek, ‘Állj!’-t mond, és 1 pontot ítél a dominálást elszenvedő vívó ellen.  
 
-**GEN-6.9.3.4.4**
+**GEN-6.9.5.3.4**
 Az ellenfél pástról való testkontakt használatával való kiszorítása/kitolása kontrolláló pontszerző akciónak minősül. (A pástról véletlen vagy találat elkerülésére szolgáló elhagyástól külön elbírálás alá esik). Ezen akció kizárólag akkor tekinthető szabályosnak, amennyiben ez nem jár az ellenfél erőszakos fellökésével, valamint a páston kívül állók veszélyeztetésével. 
 
-**GEN-6.9.3.4.5**
+**GEN-6.9.5.3.5**
 Dominancia/kontrollálás ítélet nem alkalmazható olyan helyzetekre, ahol az ellenfél ki tud törni a fogásból, és érvényes akciókat tud kezdeményezni, akkor sem, ha valamilyen aktív erőfeszítés eredményeképp a dominálni szándékozó fegyver továbbra is érinti az ellenfél találati felületét. A domináló akciók érvényességét a bíró saját hatáskörében ítéli meg.  
 
-**GEN-6.9.3.5**
+**GEN-6.9.5.4**
 A földrevitel után további küzdelem nem engedélyezett. A bíró ‘Állj’-t mond, ha valamelyik vívó a földre kerül, vagy a bíró nem tudja megítélni az akciót, vagy a dominancia megszerzése huzamosabb ideig sem sikerül (ezt a bíró saját hatáskörében ítéli meg).  
 
 
