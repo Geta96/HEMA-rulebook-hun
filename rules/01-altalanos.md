@@ -161,6 +161,9 @@ Az MHS hivatalos versenyeinek helyszínén (ide értve a versenyhez kapcsolódó
 **GEN-5.1.3**  
 A jelen szabályzatban és a mellékelt előírásokban (Lásd: felszerelés szabályzat) szereplő biztonsági intézkedések csak a vívók biztonságának megerősítését segítik elő anélkül, hogy azt kifejezetten szavatolhatnák. Ezért a felelősség – bármilyen módon alkalmazzák azokat – semmiképpen sem hárítható át az MHS-re, sem a versenyek szervezőire, sem a lebonyolítással megbízott hivatalos személyekre, sem pedig egy esetleges baleset okozóira.
 
+**GEN-5.1.4**  
+A fegyver minden olyan részének, amely az ellenféllel érintkezhet – függetlenül attól, hogy a pontozás szerint érvényes találati felületnek számít-e (például keresztvas, kosár, kengyel/hárítóív, hárítógyűrű, csészevédő vagy markolatgomb) –, tompának és sorjamentesnek kell lennie.
+
 ### Fém fegyverek esetén  
 <span id="GEN-5.2"></span>  
 
@@ -231,9 +234,21 @@ testfelület. Javasolt a derékig érő vívónadrágok használata.
 
 **GEN-5.2.4**  
 #### Fegyverek  
-Minden vívó a saját fegyveréért felelős. Azt a versenyen megfelelő állapotban, sorja és rozsdamentesen, a hegyéről minden korábbi bandázst eltávolítva kell prezentálnia. A fegyvereket a tornán erre kijelölt személyzet ellenőrzi az alábbiakban meghatározott feltételeknek megfelelően, megfelelőség esetén annak hegyét a torna erre kijelölt személyzet bebandázsolja.
+Minden vívó a saját fegyveréért felelős. A fémfegyvert a versenyen megfelelő állapotban kell bemutatni: nem lehet rajta éles vagy kicsorbult rész, sorja vagy rozsda, és repedés sem lehet a pengén vagy a fegyver egyéb részein. A hegyről minden korábbi bandázst el kell távolítani. A fegyvereket a tornán erre kijelölt személyzet ellenőrzi az alábbiakban meghatározott feltételeknek megfelelően, megfelelőség esetén annak hegyét a torna erre kijelölt személyzet bebandázsolja.
 
 Az adott versenyen minden fegyver egyszer mutatható be hivatalos fegyverellenőrzésre, kivéve, ha az ellenőr elutasítás előtt javítást kér; ilyen esetben a fegyver javítás után újra bemutatható. Az ellenőrzésen elutasított vagy kitiltott fegyver ugyanazon a versenyen módosítás után sem mutatható be újra engedélyeztetésre, és nem használható. A fegyver karakterisztikájának módosítása tilos, és a vétségek negyedik csoportjának megfelelő büntetést von maga után, ha a fegyver jellemzőit felmelegítéssel vagy más tisztességtelen módokon megváltoztatják a fegyverellenőr megtévesztése céljából.
+
+Tiltott módosításnak minősül:
+- levágott alkatrészekkel rendelkező fegyver (például rövidített keresztvas);
+- felragasztott vagy rászalagozott súlyokkal ellátott fegyver;
+- látványos, utólagos hegesztéssel módosított vagy javított fegyver;
+- a penge utólagos vékonyítása csiszolókoronggal vagy más módon.
+
+Nem minősül tiltott módosításnak:
+- a fegyver cserélhető alkatrészeinek használata;
+- a markolat javítása vagy cseréje (például bőrözéssel, zsinórozással);
+- a rozsda vagy az éles, csorbult részek javítása, csiszolása;
+- a fegyver eredeti gyártója által végzett javítás vagy módosítás.
 
 Az egyes pástok vezető bírói a fegyvereket biztonsági okból továbbra is bármikor újra ellenőrizhetik, és nagyobb sérülés esetén kitilthatják a versenyről. A vívó fegyverének kitiltása után a bíró legfeljebb 5 percnyi időt hagyhat annak cseréjére. Ha a vívó nem tud ennek eleet tenni a fenti időkereten belül, akkor nem foytathatja a versenyzést, kizárásra kerülhet a versenyszámból.
 

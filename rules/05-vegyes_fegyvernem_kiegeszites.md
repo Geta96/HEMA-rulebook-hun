@@ -320,25 +320,13 @@ Megjegyzés:
 - A velük való védekezés nehézkes lehet, mert a fegyver színe és a hárítás hangja miatt a bíró nehezebben tudja megállapítani, hogy a találat a fegyvert vagy a kesztyűt érte-e. Ha ezt nem tudja egyértelműen eldönteni, kéztalálatot kell ítélnie. Az ilyen gumifegyvereket ezért kizárólag támadásra ajánlott használni.
  
 **MIX-2.2.2**  
-A fegyverek gyártó által tervezett minőségükben kell használni. Karakterisztikájuk megváltoztatása vagy bármely olyan változtatás, amely a fegyver biztonságos használatát befolyásolhatja nem engedélyezett.
-
-Tiltottan módosított fegyverek:
-- fegyver levágott alkatrészekekkel (például rövidített keresztvas);
-- felragasztott vagy rászalagozott súlyokkal ellátott fegyverek;
-- látványos, utólagos hegesztéssel módosított, javított fegyverek;
-- a pengének bármilyen utólagos módosítása (penge körcsiszolóval vagy más módon történő vékonyítása)
-
-Nem minősül tiltott módosításnak:
-- a fegyver cserélhető alkatrészeinek használata;
-- a markolat javítása vagy cseréje (például bőrözéssel, zsinórozással);
-- rozsda vagy éles, csorbult részek javítása, csiszolása;
-- a fegyver eredeti gyártója által készített javítása, módosítása
+A fegyvereket a gyártó által tervezett állapotban kell használni; karakterisztikájuk megváltoztatása vagy biztonságos használatukat befolyásoló módosításuk tilos. A fémfegyverekre vonatkozó tiltott és megengedett módosításokat a [GEN-5.2.4] pont határozza meg.
 
 **MIX-2.2.3**  
-**Állapot:** A pengén nem lehetnek éles, kicsorbult részek, sorja, rozsda, és nem lehetnek repedések sem a pengén, sem a fegyver többi részén. A fegyverek szerelékének, keresztvasának a mozgása alacsony mértékig megengedett.
+**Állapot:** A fegyvereknek sérülésmentesnek kell lenniük. A fémfegyverek állapotára a [GEN-5.2.4] pont követelményei vonatkoznak. A fegyverek szerelékének és keresztvasának kis mértékű mozgása megengedett.
 
 **MIX-2.2.4**  
-**Kontaktfelületek biztonsága:** A fegyver minden olyan részének, amely az ellenféllel érintkezhet – függetlenül attól, hogy az a pontrendszer szerint érvényes találófelületnek számít-e (pl. keresztvas, kosár, kengyel/hárítóív, hárítógyűrű, csészevédő, markolatgomb) –, tompának és sorjamentesnek kell lennie.  
+**Kontaktfelületek biztonsága:** A vegyes fegyvernemben használt fegyverek kontaktfelületeire a [GEN-5.1.4] pont követelményei vonatkoznak.
 
 **MIX-2.2.5**  
 **Méretek és súly:**  

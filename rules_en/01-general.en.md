@@ -162,6 +162,9 @@ At the venue of official MHS competitions (including training halls linked to th
 **GEN-5.1.3**  
 The safety measures specified in this ruleset and the attached standards are designed to reinforce safety but cannot guarantee it. Responsibility cannot be transferred to MHS, organisers, officials, or any person who may cause an accident.  
 
+**GEN-5.1.4**  
+Every part of a weapon that could come into contact with the opponent—whether or not it is a valid target for scoring (for example, the crossguard, basket, knucklebow, parrying ring, cup guard or pommel)—must be blunt and free of burrs.
+
 ### For steel weapons  
 <span id="GEN-5.2"></span>  
 
@@ -227,9 +230,21 @@ Between jacket and trousers there must be no body surface lacking adequate prote
 
 **GEN-5.2.4**  
 #### Weapons  
-Each fencer is responsible for their own weapon. The weapon must be presented in proper condition at the competition: free of burrs and rust, and with any previous tip tape removed. Weapons are inspected by designated staff per the requirements below; if compliant, staff will tape the tip with a visible tape.
+Each fencer is responsible for their own weapon. A steel weapon must be presented at the competition in proper condition: it must have no sharp or chipped areas, burrs or rust, and no cracks in the blade or any other part of the weapon. Any previous tip tape must be removed. Weapons are inspected by designated staff per the requirements below; if compliant, staff will tape the tip with visible tape.
 
 Each weapon may be presented for official inspection once per competition, unless the inspector requests a repair before rejecting it; in that case, it may be presented again after repair. A weapon rejected or banned at inspection may not be resubmitted for approval, even after modification, or used again at that competition. Modifying a weapon's characteristics is prohibited and incurs a penalty corresponding to fourth-group offences if the weapon's characteristics are altered using heating or other dishonest methods in order to deceive the weapon inspector.
+
+The following modifications are prohibited:
+- weapons with cut-off parts (for example, a shortened crossguard);
+- weapons fitted with glued-on or taped-on weights;
+- weapons modified or repaired with conspicuous subsequent welding;
+- any subsequent thinning of the blade, using a rotary grinder or by other means.
+
+The following are not considered prohibited modifications:
+- using interchangeable parts of the weapon;
+- repairing or replacing the grip (for example, with leather or cord wrapping);
+- repairing or sanding down rust or sharp, chipped parts;
+- repairs or modifications carried out by the weapon's original manufacturer.
 
 Referees may still recheck weapons at any time for safety and ban weapons with significant damage. After a weapon is banned, the Referee may allow up to 5 minutes for replacement. If the fencer cannot comply within the time limit, they may not continue and may be excluded from the event.
 

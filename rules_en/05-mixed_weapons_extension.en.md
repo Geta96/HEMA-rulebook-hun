@@ -323,25 +323,13 @@ Note:
 - Defending with them can be difficult because their color and the sound of a parry may make it harder for the referee to determine whether a hit landed on the weapon or the glove. If the referee cannot determine this clearly, a hand hit must be awarded. For this reason, rubber weapons are recommended for offensive use only.
 
 **MIX-2.2.2**
-Weapons must be used in the condition/specification designed by the manufacturer. Altering their characteristics or making any modification that could affect the safe use of the weapon is not permitted.
-
-Forbidden weapon modifications:
-- weapons with cut-off parts (for example, a shortened crossguard);
-- weapons fitted with glued-on or taped-on weights;
-- weapons modified or repaired with conspicuous subsequent welding;
-- any subsequent modification of the blade (thinning the blade with a rotary sander/grinder or by other means)
-
-Not considered a forbidden modification:
-- using interchangeable parts of the weapon;
-- repairing or replacing the grip/handle (for example, with leather wrapping or cord wrapping);
-- repairing or sanding/grinding down rust or sharp, chipped edges/parts;
-- repair or modification carried out by the original manufacturer of the weapon
+Weapons must be used in the condition designed by the manufacturer; altering their characteristics or making modifications that affect their safe use is prohibited. Prohibited and permitted modifications for steel weapons are defined in [GEN-5.2.4].
 
 **MIX-2.2.3**
-**Condition:** The blade must have no sharp or chipped areas, burrs, or rust, and there must be no cracks in the blade or any other part of the weapon. A small degree of movement in a weapon's fittings and crossguard is permitted.
+**Condition:** Weapons must be undamaged. Steel weapons must meet the condition requirements in [GEN-5.2.4]. A small degree of movement in a weapon's fittings and crossguard is permitted.
 
 **MIX-2.2.4**
-**Safety of contact surfaces:** Every part of the weapon that could come into contact with the opponent—regardless of whether it is considered a valid target for scoring purposes (for example, the crossguard, basket, knucklebow, parrying ring, cup guard, or pommel)—must be blunt and free of burrs.
+**Safety of contact surfaces:** Contact surfaces of weapons used in the Mixed Weapons category must comply with [GEN-5.1.4].
 
 **MIX-2.2.5**
 **Dimensions and weight:**
