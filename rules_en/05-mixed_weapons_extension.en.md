@@ -79,7 +79,7 @@ In borderline cases, the Head Referee may decide whether to allow the replacemen
 With one-handed weapons, a valid hit may be scored with the point, edge, spine, or flat of the blade.
 
 **MIX-1.3.2**
-With two-handed weapons, a valid hit may be scored with the point, edge, spine, or flat of the blade, and with the pommel only. The pommel means only the purpose-made pommel at the end of the grip; if the weapon's construction does not include a pommel, a hit may be scored in the same way with the very end of the grip. Strikes with the pommel or the end of the grip are only valid on the front mesh of the opponent's mask, provided they are delivered with controlled force or clearly indicated (cf. [LS-1.1.5], [LS-AB-1.1.6]).
+With two-handed weapons, a valid hit may be scored with the point, edge, spine, or flat of the blade, and with the pommel only. The pommel means only the purpose-made pommel at the end of the grip; if the weapon's construction does not include a pommel, a hit may be scored in the same way with the very end of the grip. Strikes with the pommel or the end of the grip are only valid on the front mesh of the opponent's mask, provided they are delivered with controlled force or clearly indicated (cf. [MIX-1.4.4.3]).
 
 **MIX-1.3.3**
 Contact with a weapon's fittings (crossguard, basket, knucklebow, parrying ring, or cup guard) is not a valid hit and scores no points. Such contact does not stop the bout; the action continues.
@@ -99,30 +99,174 @@ Weapons may not be thrown (cf. [GEN-6.16.1]). The only exception is a cloak, whi
 **MIX-1.3.7.1**
 Deliberate or dangerous execution of a strike or cut is a First-Group offence (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]); in cases of dangerous, violent, or vindictive action, it is a Second-Group offence (cf. [DIS-4.1.11], [DIS-4.1.18] / 2.4). Any hit scored in this manner is annulled (cf. [DIS-4.1.15]).
 
-### Scoring and afterblow
+### Validity and weighting of hits
 <span id="MIX-1.4"></span>
 
 **MIX-1.4.1**
-The Afterblow system rules apply to every bout, however, the restriction in [LS-AB-1.1.4] (under which hits delivered with a two handed sword in one-handed grip are always worth 1 point) does not apply in the Mixed Weapons category; as, in this category two-handed weapons must be held accordingly to [MIX-1.1.4]. no difference is made between one-handed and two-handed grips in scoring hits.
+Only the Referee decides on hit validity, applying the following fundamental rules.
 
 **MIX-1.4.2**
-**Priority target — 2 points:** Head, torso, upper arm.
-**Simple target — 1 point:** Forearm, hand, leg.
+Only intentional hits are considered valid (slipping blades, accidental, or soft hits are not). A valid hit can be achieved in the ways specified in [MIX-1.3.1]–[MIX-1.3.7.1].
 
 **MIX-1.4.3**
-An afterblow deducts points from the value of the preceding hit only if the afterblow lands on a Priority target.
+The scoring of target zones is uniform for one- and two-handed grips and makes no distinction between a cut or a thrust:
 
-**MIX-1.4.4**
-In the case of simultaneous hits, the fencer who hit a Priority target is awarded 1 point. If both fencers hit a Priority target, or neither hits a Priority target in a simultaneous exchange, neither fencer is awarded a point.
+| Name of hit | Target zone | Point value |
+| :--- | :--- | :---: |
+| **Priority** hit | **Mask (Head) and Torso** (including the upper arm) | 2 points |
+| **Simple** hit | **Limbs** (legs and arms from the elbow down) | 1 point |
 
-**MIX-1.4.5**
-If a fencer hits with both weapons within a single fencing phase, the hit with the higher point value is valid.
+**MIX-1.4.3.1**
+The line of the hips separates the torso and leg target zones.
 
-**MIX-1.4.6**
-If a fencer hits with both weapons, but more than one fencing phase elapses between the two hits, points may be awarded for the hit that landed first.
+(Tip: Hits landing on a normal (not extended/with skirt) jacket must be judged as Priority hits. Hits landing on the skirt or other extension of a jacket with a skirt or other extended design count as Simple hits.)
 
-**MIX-1.4.7**
-If a fencer hits simultaneously with both weapons while their opponent also hits with one weapon, points must be awarded according to which fencer hit a Priority target. In judging simultaneous actions, hitting with two weapons does not take precedence over hitting with one weapon.
+**MIX-1.4.3.2**
+The elbow belongs to the forearm, thus cuts landing on the elbow protector are considered Simple, 1-point hits.
+
+(Tip: Strikes landing on the elbow protector have a distinct plastic sound; in case of doubt, this sound or the lack thereof can also help determine the location of the hit.)
+
+**MIX-1.4.3.3**
+Thrusts arriving from the front above the strap of the elbow protector are considered Priority, 2-point hits.
+
+(Tip: Thrusts arriving from the front usually land on a surface perpendicular to the line of attack, thus they tend to land on the glove, torso, or upper arm. Such hits rarely fall on the forearm. In case of doubt, the Referee should award a Priority hit, assuming it landed on the upper arm.)
+
+**MIX-1.4.4.1**
+The value of a hit delivered with a one-handed grip is determined by the target zone; the grip alone does not limit it to 1 point. Two-handed weapons must be held in accordance with [MIX-1.1.4].
+
+**MIX-1.4.4.2**
+A hit to the hilt of the sword is considered a Simple hit and is worth 1 point.
+
+**MIX-1.4.4.3**
+A strike with the pommel
+
+- is permitted only with a two-handed weapon
+- is only valid on the front mesh of the opponent's mask, provided it arrives with controlled force, or the hit is clearly indicated (cf. [MIX-1.3.2])
+- is always considered a Priority hit and is worth 2 points
+- can also be executed while holding the sword hilt with one hand (for example, while using the non-sword hand to support the other fencer's arm, thereby preventing a simultaneous hit or afterblow)
+
+**MIX-1.4.4.4**
+Principle of continuity: If an attack slides continuously to a higher-value zone (e.g., slides from the hand to the torso), the higher point value (2 points) must be considered.
+
+**MIX-1.4.4.5**
+If the Head Referee judges that a higher-value target zone is unintentionally defended with a lower-value one, the Priority (higher point value) zone is awarded. This rule also applies to afterblows.
+
+(Example: After a valid original hit, the fencer who scored the original hit raises their arms and sword above their head to defend against a potential vertically descending hit, but the afterblow travels horizontally at head height and hits the arm. In this case, the Referee may judge that the fencer who scored the original hit invalidated the afterblow by covering the Priority target zone, and may award the afterblow as valid. Attempting a valid defensive action with the sword which results in a mal-parry does not qualify as covering the Priority target zone.)
+
+**MIX-1.4.4.6**
+If a fencer covers a target area with an irregular movement or intentionally conceals it and then scores a hit using that movement, the hit must be annulled and the action is classified as a Group 1 offence [GEN-6.8.2].
+
+Examples:
+- A fencer deliberately turns away, exposing their back during a spinning movement.
+- A fencer falls while executing an attack and scores a hit on the opponent's lower leg while falling.
+
+#### Judging hits
+<span id="MIX-1.5"></span>
+
+In the Mixed Weapons category, the Referee must judge hits as follows.
+
+**MIX-1.5.1**
+**Original hits**
+
+**MIX-1.5.1.1**
+A hit must be considered an original hit when
+
+- only a single hit is scored before the halt command, or
+- it is the first in temporal order among multiple hits in the bout, provided that
+- the first hit precedes the second hit by at least one fencing time, therefore
+- completion of the first hit preceded the start of the movement directly delivering the second hit.
+
+**MIX-1.5.1.2**
+If a single hit is scored or no valid afterblow occurs (see below), the full point value corresponding to the weighting rules must be awarded.
+
+**MIX-1.5.2**
+**Simultaneous hits**
+
+**MIX-1.5.2.1**
+When both fencers receive a hit within one fencing time, this may be either a simultaneous hit or a double hit.
+
+**MIX-1.5.2.2**
+Hits must be considered double when
+
+- both hits occur within the same fencing time,
+- there is not a full fencing time difference between the two hits, therefore
+- the Referee cannot clearly establish that completion of one hit preceded the start of the movement directly delivering the other hit.
+- The movement directly delivering the hit may be, for example, a simple (direct or indirect) attack/stop-hit/riposte; or, in a compound attack/stop-hit/riposte, the final motion aimed at the final target.
+- Examples (examining action timing, not action priority): stop-hit into a simple attack, or into the final movement of a compound attack, where both actions land.
+
+**MIX-1.5.2.3**
+In cases of simultaneous hits AND double hits, both fencers are considered hit. Hits must be awarded as follows:
+- the difference in the value of the hits scored by the two fencers must be awarded to the fencer who scored the higher-value hit;
+- if both fencers scored a 2-point hit, no points are awarded to either fencer;
+- if both fencers scored a 1-point hit, no points are awarded to either fencer;
+- if one fencer scored a 1-point hit and the other a 2-point hit simultaneously, 1 point must be awarded to the fencer who scored the 2-point hit.
+
+**MIX-1.5.2.4**
+If a fencer hits with both weapons within a single fencing tempo, the hit with the higher point value is considered.
+
+**MIX-1.5.2.5**
+If a fencer hits with both weapons, but more than one fencing tempo elapses between the two hits, points may be awarded for the hit that landed first.
+
+**MIX-1.5.2.6**
+If one fencer hits simultaneously with both weapons while their opponent also lands a hit with one weapon, points must be awarded in accordance with [MIX-1.5.2.3]. Hitting with two weapons does not take precedence over hitting with one weapon.
+
+**MIX-1.5.3**
+**Afterblows**
+
+**MIX-1.5.3.1**
+A hit is considered an afterblow and reduces the value (weight) of the original hit if it is executed as follows:
+
+- **after a fencer has received a valid hit**;
+- the fencer lands a hit with an immediate, **simple**, after-action executed without indecision or delay;
+- without a clearly perceptible break/separation in the fencing, or a re-evaluation of fencing roles;
+- the afterblow is valid only in the fencing tempo immediately following the original hit;
+- the afterblow only modifies (reduces) the value of the original hit if it lands on a **Priority (2-point)** target zone (cf. [MIX-1.5.3.3]).
+
+Examples of a successful afterblow (examining action timing, not action priority):
+
+- a stop-hit lands during the preparation of an attack, **before the final movement of the attack has begun** (the attack lands outside fencing time and therefore qualifies as an afterblow);
+- an afterblow landed with a **simple riposte after a failed parry (received hit)**;
+- a fencer receives a hit in the first tempo of a two-tempo compound attack but achieves an afterblow with the second tempo of the compound attack.
+
+Examples of an unsuccessful afterblow:
+
+- after receiving a hit, the fencer raises the hand back to prepare an attack or to change target (an immediately initiated Zwerchau does not qualify as raising the hand back);
+- after receiving a hit, the fencer executes a compound attack comprising multiple tempo;
+- after receiving a hit, the fencer does not immediately begin the afterattack;
+- after receiving a hit, the fencer executes an unsuccessful attack and then hits with a new, repeated attack.
+
+**MIX-1.5.3.2**
+For consistent rule application, the Head Referee determines a clearly perceptible interruption of the fencing time based on the following observable events:
+
+- When the Referee perceives the first hit, the bout is stopped; actions initiated after the halt must be annulled, and these belong to first-group disciplinary offences (Valid afterblows can still be started when the Referee has already perceived the first hit and while calling "Halt!") (cf. General / Conduct of the bout).
+- A clearly perceptible temporal difference exists if, between the two hits, any of the following is observed:
+  - clear withdrawal/raising-back of the weapon, or withdrawal of threat;
+  - initiation of the next step instead of/before the after-cut or after-thrust;
+  - a moment when the opponent is no longer under immediate threat.
+
+**MIX-1.5.3.3**
+With an afterblow, a fencer cannot increase their own score; it reduces the score of the fencer who achieved the valid original hit as follows:
+- If the afterblow qualifies as a Priority hit, a **2-point** hit (Head/Torso/Upper Arm): it **deducts 1 point** from the original hit's score.
+- If the afterblow qualifies as a Simple hit, a **1-point** hit (Forearm/Hand/Leg): it **deducts 0 points** (does not modify the original hit's score).
+
+**MIX-1.5.3.4**
+The effect of the afterblow on the score:
+
+| Original hit zone (Points received) | Afterblow zone (Deduction) | Final points awarded to original hitter |
+| :---: | :---: | :---: |
+| Simple (1) | Simple (-0) | **1** |
+| Simple (1) | Priority (-1) | **0** |
+| Priority (2) | Simple (-0) | **2** |
+| Priority (2) | Priority (-1) | **1** |
+
+#### Effect of penalties
+<span id="MIX-1.6"></span>
+
+**MIX-1.6.1**
+If an original hit and an afterblow occur in a bout, and the original hit is annulled due to a rule violation that contributed directly to it (cf. [DIS-4.1.4], [DIS-4.1.15]–[DIS-4.1.17], [DIS-4.1.18]), the second hit (the original afterblow) becomes the first valid hit, and the fencer scoring it receives the points determined for that zone (1 or 2 points).
+
+**MIX-1.6.2**
+If an original hit and an afterblow occur in a bout, and the afterblow is annulled due to a rule violation that contributed directly to it (cf. [DIS-4.1.4], [DIS-4.1.15]–[DIS-4.1.17], [DIS-4.1.18]), the annulled afterblow does not deduct any points from the original hit.
 
 ## Equipment
 <span id="MIX-2"></span>

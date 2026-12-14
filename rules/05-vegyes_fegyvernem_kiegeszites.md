@@ -79,7 +79,7 @@ Határesetekben a vezetőbíró a szabályrendszer logikája alapján döntheti 
 Az egykezes fegyverekkel a penge hegyével, élével, gerincével és lapjával is lehet érvényes találatot elérni.  
 
 **MIX-1.3.2**  
-A kétkezes fegyverekkel a penge hegyével, élével, gerincével, lapjával, valamint kizárólag a markolatgombbal (pommel) lehet érvényes találatot elérni. A markolatgomb alatt kizárólag a markolat végén elhelyezkedő, erre a célra szolgáló markolatgombot kell érteni; amennyiben a fegyver kialakítása miatt nem rendelkezik markolatgombbal, a markolat legvégével hasonló módon lehet találatot adni. A markolatgombbal vagy a markolat legvégével végrehajtott ütés kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [LS-1.1.5], [LS-AB-1.1.6]).
+A kétkezes fegyverekkel a penge hegyével, élével, gerincével, lapjával, valamint kizárólag a markolatgombbal (pommel) lehet érvényes találatot elérni. A markolatgomb alatt kizárólag a markolat végén elhelyezkedő, erre a célra szolgáló markolatgombot kell érteni; amennyiben a fegyver kialakítása miatt nem rendelkezik markolatgombbal, a markolat legvégével hasonló módon lehet találatot adni. A markolatgombbal vagy a markolat legvégével végrehajtott ütés kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [MIX-1.4.2.3]).
 
 **MIX-1.3.3**  
 A fegyver szerelékét (keresztvas, kosár, kengyel/hárítóív, hárítógyűrű, csészevédő) elért érintés nem számít érvényes találatnak, és nem ér pontot. Az ilyen érintés a küzdelmet nem állítja meg és az akció folytatódik.
@@ -99,30 +99,171 @@ A fegyvereket tilos eldobni (vö. [GEN-6.16.1]). Ez alól az egyetlen kivétel a
 **MIX-1.3.7.1**  
 A vágás vagy ütés szándékos vagy veszélyes végrehajtása az első csoportba tartozó vétség (vö. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), veszélyes, erőszakos vagy rosszindulatú akció esetén pedig második csoportba tartozó vétség (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.4), és az így elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
 
-### Pontozás és Afterblow (Utántalálat)  
+### A találat érvényessége és súlyozása
 <span id="MIX-1.4"></span>  
 
 **MIX-1.4.1**  
-Az Utántalálat (Afterblow) rendszer szabályai érvényesek minden küzdelemre, azonban az [LS-AB-1.1.4] pontban foglalt korlátozás (amely szerint a kétkezes fegyver egykezes fogással adott találat mindig 1 pontot ér) a Vegyes Fegyvernem kategóriában nem alkalmazandó; Mivel ebben a kategóriában a kétkezes fegyvereket a [MIX-1.1.4] pontnak megfelelően kell tartani, a találatok értékelésekor nincs különbség az egykezes és a kétkezes fogás között.
+A találat érvényességéről a versenybíró dönt az alábbi alapvető szabályok figyelembevételével.
 
 **MIX-1.4.2**  
-**Kiemelt találati felület (Priority target) - 2 pont:** Fej, torzó, felkar.  
-**Egyszerű találati felület (Simple target) - 1 pont:** Alkar, kéz, láb.  
+Csak a szándékos találatok érvényesek; a véletlen, puha vagy lecsúszó érintések nem számítanak találatnak. Érvényes találatot a [MIX-1.3.1]–[MIX-1.3.7.1] pontokban meghatározott módokon lehet elérni.
 
-**MIX-1.4.3**  
-Az utántalálat csak akkor von le pontot a megelőző találat értékéből, ha az utóvágás kiemelt találati felületet ér.  
+**MIX-1.4.3**
+A találatok pontozása a találati zóna alapján történik; az egy- és kétkezes fogás nem módosítja a találati zónához tartozó pontértéket és nem tesz különbséget vágás vagy szúrás között:
 
-**MIX-1.4.4**  
-Egyidejű találat esetén az a vívó kap 1 pontot, aki a kiemelt találati felületet találta el. Ha mindkét vívó kiemelt felületet talál, vagy egyikük sem talál kiemelt felületet egyidejű találatnál, egyik fél sem kap pontot.  
+| Találat neve | Találati zóna | Pontérték |
+| :--- | :--- |:--- |
+| **Kiemelt** találat | **Maszk (Fej) és Test** (beleértve a felkart) | 2 pont |
+| **Egyszerű** találat | **Végtagok** (lábak, illetve a karok könyöktől lefelé)| 1 pont |
 
-**MIX-1.4.5**  
-Ha egyik vívó egyetlen vívótempón (fencing-phase) belül talál mindkét fegyverével, a magasabb pontértékű találat érvényes. 
+**MIX-1.4.3.1**
+A csípő vonala választja el a test és lábtalálatok zónáját.
 
-**MIX-1.4.6**  
-Ha egyik vívó mindkét fegyverével talál, de a két találat között több mint egy vívótempó telik el, abban az esetben az időben első találatért jutalmazható ponttal. 
+(Tipp: a normál (nem hosszabbított/szoknyával ellátott) kabátra eső találatokat Kiemelt találatnak kell értékelni. A szoknyás vagy egyéb módon hosszabbított kabátok szoknyájára, hosszabbítására eső találatok Egyszerű találatnak számítanak.)
 
-**MIX-1.4.7**  
-Ha az egyik vívó mindkét fegyverével egyszerre talál, miközben az ellenfél is talál az egyik fegyverével egyidejűleg, a pontokat aszerint kell megítélni, hogy melyik vívó talált kiemelt felületet (Priority target). A két fegyverrel történő találat nem élvez elsőbbséget az egy fegyverrel történő találattal szemben az egyidejű akciók elbírálásakor.  
+**MIX-1.4.3.2**
+A könyék az alkarhoz tartozik, így a könyékvédőre érkező vágások Egyszerű, 1 pontos találatnak minősülnek
+
+(Tipp: A könyékvédőre érkező ütéseknek jelegzetes műanyagos hangja, kétség esetén ez a hang vagy a hiánya is segíthet eldönteni a találat helyét.)
+
+**MIX-1.4.3.3**
+A szemből érkező szúrások a könyékvédő pántja fölött Kiemelt, 2 pontos találatnak minősülnek
+
+(Tipp: A szemből érkező szúrások legtöbbször támadás vonalára merőleges felületen ülnek meg, így a kesztyűn, testen vagy felkaron szoktak megülni. Az alkarra ilyen találatok ritkán esnek. Kétség esetén a bíró ítéljen Kiemelt találatot, a felkarra esést feltételezve.) 
+
+**MIX-1.4.4.1**
+Az egykezes fogással elért találat pontértékét is kizárólag a találati zóna határozza meg; a fogásmód önmagában nem korlátozza 1 pontra. A kétkezes fegyvereket a [MIX-1.1.4] pontnak megfelelően kell tartani.
+
+**MIX-1.4.4.2**
+A kard markolatát ért találat Egyszerű találatnak minősül és 1 pontot ér.
+
+**MIX-1.4.4.3**
+A markolatgombbal való ütés
+
+- kizárólag kétkezes fegyverrel engedélyezett
+- kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [MIX-1.3.2])
+- minden esetben Kiemelt találatnak számít és 2 pontot ér
+- a kard markolatát egy kézzel fogva is végrehajtható (például miközben kardot nem fogó kezével támasztja az másik vívó karját, ezzel az egyidejű- vagy utántalálatot akadályozva)
+
+**MIX-1.4.4.4**
+Folytatólagosság elve: ha egy támadás folyamatosan tovább halad egy magasabb értékű találati zónára, például a kézről a testre csúszik, a magasabb, 2 pontos értéket kell figyelembe venni.
+
+**MIX-1.4.4.5**
+Amennyiben a vezető bíró úgy ítéli meg, hogy egy magasabb értékű találati zónát akaratlanul egy alacsonyabb értékűvel védenek, a Kiemelt (magasabb pontértékű) zónát értékeli. Ezen szabály utánakciókra is érvényes.
+(Példa: Érvényes eredeti találat után az eredeti találatot elért vívó feje fölé emeli a karjait és kardját, hogy egy esetleges felülről függőlegesen érkező találatot védjen, viszont az utánakció vízszintesen halad fejmagasságban és karon találja. Ilyenkor a bíró ítélheti úgy, hogy az eredeti találatot elért vívó érvénytelenítette az utántalálatot a Kiemelt találati zóna takarásával és ítélheti érvényesnek az utánakciót. - Ha a karddal végrehajtott, egyébként szabályos védelmi mozdulat úgynevezett „rossz hárításhoz” vezet, az nem minősül a prioritást élvező célzóna fedezésének.)
+
+**MIX-1.4.4.6**
+Amennyiben a vívó rendellenes mozdulattal vagy szándékosan takarja el egy találati felületét és ilyen mozdulat segítségével találatot szerez, azt érvényteleníteni kell és első csoportba tartozó vétségnek minősül [GEN-6.8.2]
+
+Példa: 
+- Vívó direkt kifordul, hátát mutatja egy pörgő mozdulat közben,
+- Vívó elesik a támadás kivitelezése alatt és esés közben találatot szerez ellenfele lábszárán
+
+#### A találatok elbírálása
+<span id="MIX-1.5"></span>
+
+A Vegyes Fegyvernem szabályai alkalmazásakor a versenybírónak a következőképpen kell bíráskodnia:  
+
+**MIX-1.5.1**
+**Eredeti találat**
+
+**MIX-1.5.1.1**
+A találatot eredeti találatnak kell tekinteni, amikor
+
+- a menet megállításig egyetlen találat (egyedüli találat) születik vagy
+- a menetben több találat közül időben az első, amennyiben
+- az első találat legalább egy vívóidővel megelőzi a második találatot, tehát
+- az első találat befejezése megelőzte a második találathoz közvetlenül elérő mozdulat megkezdését
+
+**MIX-1.5.1.2**
+Amennyiben egyedüli találat születik vagy nem történik érvényes utántalálat (lásd lentebb), a találat súlyozási szabályoknak megfelelő teljes pontot meg kell ítélni.
+
+
+**MIX-1.5.2**
+**Egyidejű találatok**
+
+**MIX-1.5.2.1**
+Amikor egy vívómenetben mindkét vívó egy vívóidőnél kevesebb időn belül találatot kap, ez lehet egyidejű találat, vagy kettős találat.  
+
+**MIX-1.5.2.2**
+A találatokat kettősnek kell tekinteni, amikor  
+
+- mindkét találat ugyanabba a vívó időbe esik,  
+- nincs egy vívóidőnyi különbség a két találat közt, tehát  
+- a versenybíró nem tudja egyértelműen megállapítani, hogy az egyik találat befejezése megelőzte volna a másik találatot közvetlenül elérő mozdulat megkezdését.  
+- A találatot közvetlenül elérő mozdulat lehet pl. egyszerű (direkt vagy indirekt) támadás/közbetámadás/riposzt; vagy összetett támadás/közbetámadás/riposzt esetén az utolsó mozzanat, ami a találat végső célpontjára irányul  
+- Példák (nem akció-prioritást, hanem akció-időzítést vizsgálva): közbetámadás egyszerű támadásba, vagy összetett támadás utolsó mozzanatába, ahol mindkét akció talál. 
+
+**MIX-1.5.2.3**
+Egyidejű találatok ÉS kettős találatok esetén mindkét vívó találatot kapottnak tekintendő. A találatokat a következőképpen kell megítélni: 
+- a két vívó által elért találat értékének különbözetét kell ítélni a magasabb értékű találatot elért vívónak;
+- ha mindkét vívó kétpontos találatot ért el, egyik vívónak sem kell pontot ítélni;
+- ha mindkét vívó egypontos találatot ért el, egyik vívónak sem kell pontot ítélni;
+- ha az egyik vívó egy-, a másik kétpontos találatot ért el egyidejűleg, annak a vívónak kell 1 pontot ítélni, aki a kétpontos találatot érte el.  
+
+**MIX-1.5.2.4**
+Ha egy vívó egyetlen vívótempón belül mindkét fegyverével talál, a magasabb pontértékű találatot kell figyelembe venni.
+
+**MIX-1.5.2.5**
+Ha egy vívó mindkét fegyverével talál, de a két találat között több mint egy vívótempó telik el, az időben első találatért ítélhető pont.
+
+**MIX-1.5.2.6**
+Ha az egyik vívó mindkét fegyverével egyszerre talál, miközben az ellenfél az egyik fegyverével szintén egyidejűleg talál, a pontokat a [MIX-1.5.2.3] szerint kell megítélni. A két fegyverrel történő találat nem élvez elsőbbséget az egy fegyverrel történő találattal szemben.
+
+**MIX-1.5.3**
+**Utántalálatok**
+
+**MIX-1.5.3.1**
+Egy találat utántalálatnak minősül, és csökkenti az eredeti találat értékét (súlyosságát), ha a következőképp hajtják végre:  
+
+- **miután valaki érvényes találatot kapott**,  
+- azonnali, **egyszerű**, határozatlanság vagy késedelem nélkül végrehajtott utánakcióval találatot ér el;  
+- anélkül, hogy a vívásban egyértelműen érzékelhető megszakítás, szétválás vagy a vívószerepek újraértékelődése következne be;  
+- Az utántalálat kizárólag az eredeti találatot közvetlenül követő vívótempóban érvényes;
+- az utántalálat csak akkor módosítja (csökkenti) az eredeti találat értékét, ha **Kiemelt (2 pontos)** találati zónát ér (vö. [MIX-1.5.3.3]).  
+- Példák sikeres utántalálatra (nem akció-prioritást, hanem akció-időzítést vizsgálva):  
+    - közbetámadásból találat esik előkészítés közben, **mielőtt a támadás végső mozzanatát megkezdték**, (a támadás vívóidőn kívül talál, így utántalálatnak minősül);  
+    - **sikertelen védés (kapott találat) utáni egyszerű riposzttal** elért utántalálat
+    - két ütemű összetett támadás első ütemében találatot kap a vívó, de az összetett támadás második ütemével utántalálatot ér el.
+- Példák sikertelen utántalálatra
+    - találat után a vívó visszaemeli a kezét a támadása előkészítésére vagy a célpont váltáshoz (azonnal indított Zwerchau nem minősül kéz visszaemelésnek)
+    - találat után többütemű összetett támadást hajt végre a vívó
+    - találat után a vívó nem kezdi meg azonnal az utántámadását
+    - találat után a vívó sikertelen támadást hajt végre, mire egy újabb ismételt támadással talál
+
+**MIX-1.5.3.2**
+A szabályalkalmazás egységessége érdekében a vezetőbíró az alábbi, megfigyelhető események alapján állapítja meg a vívómenet jól érzékelhető megszakadását:  
+
+- A versenybíró az első találat észlelésekor megállítja a küzdelmet, olyan akciókat amiket a küzdelem megállítása után intítottak, érvénytelenné kell nyilvánítani, ezek a fegyelmi vétségek első csoportjába tartoznak (az előtalálat észlelés és 'Állj!' kiadása alatt eltelt időben érvényes utántalálatok indíthatóak) (v.ö. Általános/A mérkőzés menete).  
+- Jól érzékelhető időbeli különbség áll fenn, ha a két találat között bármely az alábbiak közül megfigyelhető:  
+    - a fegyver egyértelmű visszahúzása, visszaemelése, vagy a fenyegetés visszavonása  
+    - következő lépés megkezdése az utánvágás, -szúrás helyett vagy előtt  
+    - olyan pillanat, amikor az ellenfél már nem áll közvetlen fenyegetés alatt  
+
+**MIX-1.5.3.3**
+Az utántalálattal a vívó nem növelheti saját pontszámának az értékét, az érvényes eredeti találatot elérő vívó pontszámát csökkenti az alábbiak szerint:
+- Ha az utántalálat Kiemelt találatnak, **2 pontos** találatnak minősül (Fej/Test/Felkar): **1 pontot von le** az eredeti találat pontszámából.
+- Ha az utántalálat Egyszerű találatnak, **1 pontos** találatnak minősül (Alkar/Kéz/Láb): **0 pontot von le** (nem módosítja az eredeti találat pontszámát).
+
+**MIX-1.5.3.4**
+Az utántalálat pontszámra gyakorolt hatása:
+
+| Eredeti találat zónája (Kapott pont) | Utántalálat zónája (Levonás) | Előütő által kapott végső pont |
+| :---: | :---: | :---: |
+| Egyszerű (1) | Egyszerű (-0) | **1** |
+| Egyszerű (1) | Kiemelt (-1) | **0** |
+| Kiemelt (2) | Egyszerű (-0) | **2** |
+| Kiemelt (2) | Kiemelt (-1) | **1** |
+
+#### Büntetések hatása
+
+<span id="MIX-1.6"></span>
+
+**MIX-1.6.1**
+Ha egy menetben történik egy elő- és egy utántalálat, és az eredeti találatot adó vívó találata érvénytelenítésre kerül a találathoz közvetlenül hozzájáruló vétség elkövetése miatt (vö. [DIS-4.1.4], [DIS-4.1.15]–[DIS-4.1.17], [DIS-4.1.18]), akkor a második találat (az eredeti utántalálat) az első érvényes találattá lép elő, és a találatot szerző vívó megkapja az érintett zónának megfelelő pontot (1 vagy 2 pontot).
+
+**MIX-1.6.2**
+Ha egy menetben történik egy elő- és egy utántalálat, és az utántalálatot adó vívó találata érvénytelenítésre kerül a találathoz közvetlenül hozzájáruló vétség elkövetése miatt (vö. [DIS-4.1.4], [DIS-4.1.15]–[DIS-4.1.17], [DIS-4.1.18]), akkor az érvénytelenített utántalálat nem von le pontot az eredeti találatból.
 
 ## Felszerelés  
 <span id="MIX-2"></span>  
