@@ -17,7 +17,7 @@ A fencer may hold a one-handed weapon by its grip or pommel, as they prefer.
 **Two-handed weapons:** Any weapon with a two-handed grip is considered a two-handed weapon, regardless of blade length. The grip is longer than 25 cm.
 
 **MIX-1.1.4**
-Two-handed weapons must generally be held with both hands. If used with one hand, the hand must hold the grip directly below the crossguard or basket. With a two-handed weapon, scoring a hit while holding only the pommel/end of the grip is prohibited. An action of this nature is a first-group offence (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), and any hit scored in this manner is annulled (cf. [DIS-4.1.15]).
+Two-handed weapons must generally be held with both hands. If used with one hand, the hand must hold the grip directly below the crossguard or basket. With a two-handed weapon, scoring a hit while holding only the pommel/end of the grip is prohibited. Sliding the hand along the grip to covertly use the weapon as a throwing weapon is also prohibited. An action of this nature is a First-Group offence (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), and any hit scored in this manner is annulled (cf. [DIS-4.1.15]).
 
 **MIX-1.1.5**
 To change their grip, a fencer may release the weapon with their primary hand and hold it only with their rear hand, but fencing in this grip is prohibited. Doing so is a first-group offence (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), and any hit scored in this manner is annulled (cf. [DIS-4.1.15]).
@@ -34,7 +34,7 @@ A fencer may use the following weapon combinations at the same time:
 Accidentally dropping a weapon (excluding the deliberate putting down of a secondary weapon under MIX-1.2.4) is a first-group offence (yellow card on the first offence, red card on subsequent offences; cf. [DIS-4.1.9]–[DIS-4.1.10]), and the Referee immediately calls "Halt!" (cf. [GEN-6.9.2.9]).
 
 **MIX-1.1.7.1**
-Deliberately dropping or throwing a weapon (except for Cloaks) during the fencing phrase is a second-group offence (immediate red card; cf. [GEN-7.6.4], [DIS-4.1.11]).
+Deliberately dropping or throwing a weapon (except for Cloaks) during the fencing phrase is a Second-Group offence (immediate red card; cf. [GEN-7.6.4], [DIS-4.1.11]). In particular, if the fencer deliberately throws the sword at their opponent, the Referee, or another participant, or in their direction, thereby endangering others, this constitutes a Fourth-Group offence.
 
 ### Weapon combination rules
 <span id="MIX-1.2"></span>
@@ -43,22 +43,22 @@ Deliberately dropping or throwing a weapon (except for Cloaks) during the fencin
 When registering for the competition, each fencer must declare their primary weapon style (primary weapon), which may not be changed during the competition. This may be a one- or two-handed weapon. Even weapons traditionally used as secondary weapons may be declared as a primary weapon (for example, a buckler, parrying dagger, or cloak).
 
 **MIX-1.2.2**
-Fencers must use their primary weapon in every bout of the competition, except in the case specified in [MIX-1.2.6] (where a damaged primary weapon cannot be replaced and the fencer continues with a secondary weapon capable of scoring points).
+Fencers must use their primary weapon in every bout of the competition, except in the case specified in [MIX-1.2.6] (where the primary weapon malfunctions and cannot be replaced, and the fencer continues with a secondary weapon capable of scoring points).
 
 **MIX-1.2.3**
 In addition to their primary weapon, a fencer may have secondary weapons, which may be one- or two-handed. A fencer may change their secondary weapon between bouts, but not during the same bout.
 
 **MIX-1.2.4**
-During a bout, a fencer may put down or discard a secondary weapon if they prefer to continue fighting with fewer weapons, but may not pick up a new secondary weapon during the bout. Switching to a different weapon style or combination during a bout is prohibited.
+After hits, before the Referee restarts the bout, a fencer may inform the Referee that they no longer wish to use one of their secondary weapons for that bout. Within the same bout, they may not pick up a secondary weapon again in place of the weapon they put down.
 
 **MIX-1.2.5**
-If a weapon is damaged during a bout, the fencer may replace it with a weapon of the same style (for example, a rapier with a rapier, or a messer with a messer). If no replacement weapon is available, the fencer must continue with their remaining weapon(s).
+If a weapon malfunctions during a bout, the fencer may replace it with a weapon of the same style (for example, a rapier with a rapier, or a messer with a messer). If no replacement weapon is available, the fencer must continue with their remaining weapon(s).
 
 **MIX-1.2.6**
 If a fencer cannot replace their primary weapon within the replacement time limit of up to 5 minutes allowed by the Referee (cf. [GEN-5.2.4]), they may continue fighting with their secondary weapon, provided it can score points. If they have no weapon capable of scoring and cannot obtain a replacement of their original weapon style within the time limit, the general rules apply (cf. [GEN-5.2.4], [GEN-6.12]): the fencer may not continue the bout (and may be excluded from the event), their opponent is declared the winner, and the score is recorded in accordance with [GEN-6.12].
 
 **MIX-1.2.7**
-**Changing a weapon within the same weapon style:** The primary weapon style may not be changed during the competition (see MIX-1.2.1), and the secondary weapon may only be changed between bouts (see MIX-1.2.3). Two weapons are considered to be of the same style if their blade type, length, and handling are substantially the same; a difference in the grip or guard construction alone does not make them different weapon styles.
+**Changing a weapon within the same weapon style:** The primary weapon style may not be changed during the competition (see MIX-1.2.1), and the secondary weapon may only be changed between bouts (see MIX-1.2.3). Two weapons are considered to be of the same weapon style if their general designation (rapier, sabre, etc.), blade type (straight or curved), length, and weight are the same within a 10% tolerance. A difference in the grip or guard construction alone does not make them different weapon styles, as long as the weapon construction requires the same level of glove protection (cf. [MIX-2.1]).
 
 The following are examples of weapons of the same style (replacement is permitted):
 - Swept-hilt rapier ↔ cup-hilt rapier.
@@ -91,13 +91,13 @@ A hit to the weapon grip is valid and has the same value as a hit to the back of
 Weapons without blades (for example, shields or cloaks) cannot score points; they may only be used for defence, distraction, and controlling the opponent's weapon.
 
 **MIX-1.3.6**
-Weapons may not be thrown (cf. [GEN-6.16.1]). The only exception is a cloak, which may be thrown to distract the opponent. Throwing a weapon is a second-group offence (immediate red card and annulment of any hit scored; cf. [DIS-4.1.11], [DIS-4.1.18] / 2.1), or a fourth-group offence in cases of deliberate brutality or endangerment. Dropping a weapon is penalised in accordance with [MIX-1.1.7]-[MIX-1.1.7.1].
+Weapons may not be thrown (cf. [GEN-6.16.1]). The only exception is a cloak, which may be thrown to distract the opponent. If this rule is violated, any hit scored by the offending fencer must be annulled and they must receive a Second-Group penalty (red card; cf. [DIS-4.1.11], [DIS-4.1.18] / 2.1). In cases of deliberate brutality or endangerment, the offence belongs to the Fourth-Group category. Dropping a weapon is penalised in accordance with [MIX-1.1.7]-[MIX-1.1.7.1].
 
 **MIX-1.3.7**
 **One-handed weapons with short blades (blade length of 50 cm or less):** Unlike the rule in MIX-1.3.1, these weapons may only be used to thrust; striking and cutting are prohibited. As the basket and crossguard are very close to the blade's cutting edge, an attack with the edge would be dangerous. A valid hit may only be scored with the point; contact with the edge or flat does not score a point.
 
 **MIX-1.3.7.1**
-Deliberate or dangerous execution of a strike or cut is a first-group offence (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), or a second-group offence in cases of dangerous, violent, or vindictive action (cf. [DIS-4.1.11], [DIS-4.1.18] / 2.4), and any hit scored in this manner is annulled (cf. [DIS-4.1.15]).
+Deliberate or dangerous execution of a strike or cut is a First-Group offence (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]); in cases of dangerous, violent, or vindictive action, it is a Second-Group offence (cf. [DIS-4.1.11], [DIS-4.1.18] / 2.4). Any hit scored in this manner is annulled (cf. [DIS-4.1.15]).
 
 ### Scoring and afterblow
 <span id="MIX-1.4"></span>

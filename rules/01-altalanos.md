@@ -573,7 +573,7 @@ Ha a vívó valamelyik határvonalat teljesen, tehát mindkét lábbal túlhalad
 Az első kilépésnél a vívó figyelmeztetést kap.  
 
 **GEN-6.11.5.2**  
-Minden, a mérkőzésen belüli további esetben a küzdőtér határvonalát túlhaladó versenyző találattal büntetendő (ellenfele a kiosztható legnagyobb pontot kapja), akkor is ha ténylegesen nem találták el.  
+Minden, a mérkőzésen belüli további esetben a küzdőtér határvonalát túlhaladó versenyző ellen az adott fegyvernemben egy akcióért megítélhető legmagasabb pontértéket kell megítélni, akkor is ha ténylegesen nem találták el.  
 
 **GEN-6.11.6**  
 Semmilyen büntetéssel nem büntetendő az a vívó, aki valamelyik határvonalat nem szándékosan, hanem bármilyen váratlan esemény, baleset (például lökés) következtében lépi át.  

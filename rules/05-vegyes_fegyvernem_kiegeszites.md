@@ -17,7 +17,7 @@ Az egykezes fegyvereket a vívó tetszése szerint foghatja a markolatuknál vag
 **Kétkezes fegyverek:** Minden olyan fegyver, amely kétkezes markolattal rendelkezik, kétkezes fegyvernek minősül, a penge hosszától függetlenül. A markolat hossza hosszabb, mint 25 cm.  
 
 **MIX-1.1.4**  
-A kétkezes fegyvereket alapvetően két kézzel kell fogni. Ha egy kézzel használják, akkor a markolaton közvetlenül a keresztvas vagy a kosár alatt kell fogni. Kétkezes fegyvernél tilos kizárólag a markolatgombnál/markolat legvégén fogva találatot elérni. Az ilyen jellegű akció az 1. csoportos vétségek kategóriájába tartozik (vö. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), és az így elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
+A kétkezes fegyvereket alapvetően két kézzel kell fogni. Ha egy kézzel használják, akkor a markolaton közvetlenül a keresztvas vagy a kosár alatt kell fogni. Kétkezes fegyvernél tilos kizárólag a markolatgombnál/markolat legvégén fogva találatot elérni. Tilos a kezet a markolaton csúsztatni, így burkoltan dobófegyverként használni. Az ilyen jellegű akció az Első csoportos vétségek kategóriájába tartozik (vö. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), és az így elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
 
 **MIX-1.1.5**  
 A markolaton való fogásváltás céljából a vívó elengedheti a fegyvert a fő kezével, és tarthatja csak a hátsó kezével, de ilyen fogásmódban vívni tilos. Ennek megszegése 1. csoportos vétség (vö. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), és az így elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
@@ -34,7 +34,7 @@ Egy vívó egyidejűleg a következő fegyverkombinációkat használhatja:
 A fegyver véletlen elejtése 1. csoportos vétség (első alkalommal sárga, ismételt esetben piros lap; vö. [DIS-4.1.9]–[DIS-4.1.10]), és a bíró azonnal „Állj!” parancsot ad (vö. [GEN-6.9.2.9]).
 
 **MIX-1.1.7.1**
-A fegyver küzdelem közbeni szándékos elejtése vagy eldobása (Köpeny kivételével) 2. csoportos vétség (azonnali piros lap; vö. [GEN-7.6.4], [DIS-4.1.11]). Adott esetben 4. csoportos vétség
+A fegyver küzdelem közbeni szándékos elejtése vagy eldobása (Köpeny kivételével) 2. csoportos vétség (azonnali piros lap; vö. [GEN-7.6.4], [DIS-4.1.11]). Adott esetben, ha szándékoltan ellenfelének, a bírónak vagy egyéb résztvevőknek vagy az ő irányukba dobja a kardját a vívó ezzel másokat veszélyeztetve az a 4. csoportos vétségek kategóriába tartozó büntetést von maga után.
 
 ### Fegyverkombinációs szabályok
 <span id="MIX-1.2"></span>  
@@ -43,22 +43,22 @@ A fegyver küzdelem közbeni szándékos elejtése vagy eldobása (Köpeny kivé
 A versenyre való jelentkezéskor minden vívó meghatározza a fő fegyverstílusát (elsődleges fegyver), amelyet a verseny során nem változtathat meg. Ezek lehetnek egy- vagy kétkezes fegyverek. Még a hagyományosan kiegészítő fegyverek is számíthatnak fő fegyvernek (pl. buckler/ökölpajzs, hárítótőr, köpeny).  
 
 **MIX-1.2.2**  
-A vívóknak a verseny minden mérkőzésén használniuk kell az elsődleges fegyverüket, kivéve a [MIX-1.2.6] pontban meghatározott esetet (amikor a sérült fő fegyver nem pótolható, és a vívó pontszerzésre alkalmas másodlagos fegyverrel folytatja a küzdelmet).  
+A vívóknak a verseny minden mérkőzésén használniuk kell az elsődleges fegyverüket, kivéve a [MIX-1.2.6] pontban meghatározott esetet (amikor az elsődleges fegyver meghibásodik, és a vívó nem tudja pótolni, és a vívó pontszerzésre alkalmas másodlagos fegyverrel folytatja a küzdelmet).  
 
 **MIX-1.2.3**  
 A fő fegyver mellett a vívónak lehetnek kiegészítő (másodlagos) fegyverei, amelyek lehetnek egy- vagy kétkezes fegyverek is. A vívó a mérkőzések között megváltoztathatja a másodlagos fegyverét, de egyazon mérkőzés közben nem.  
 
 **MIX-1.2.4**  
-A mérkőzés során a vívó leteheti a kiegészítő fegyverét (megszabadulhat tőle), ha inkább kevesebb fegyverrel folytatná a küzdelmet, de mérkőzés közben nem vehet fel új kiegészítő fegyvert. Tilos mérkőzés közben eltérő fegyverstílusra vagy kombinációra váltani.  
+Találatok után, mielőtt a bíró a küzdelmet újraindítaná, a vívó jelezheti a bírónak, hogy nem használja tovább a valamelyik kiegészítő fegyverét azon a meccsen. Ugyanazon meccsen belül már nem veheti fel újra kiegészítő fegyvert a lerakott fegyver helyett. 
 
 **MIX-1.2.5**  
-Ha egy fegyver a mérkőzés során megsérül, a vívó kicserélheti azt egy ugyanolyan stílusú fegyverre (pl. rapírt rapírra, messert messerre). Ha nincs cserefegyver, a maradék fegyverrel kell folytatnia.  
+Ha egy fegyver a mérkőzés során meghibásodik, a vívó kicserélheti azt egy ugyanolyan stílusú fegyverre (pl. rapírt rapírra, messert messerre). Ha nincs cserefegyver, a maradék fegyverrel kell folytatnia.  
 
 **MIX-1.2.6**  
 Ha a vívó a bíró által biztosított, legfeljebb 5 perces csereidőn belül (vö. [GEN-5.2.4]) nem tudja kicserélni a fő fegyverét, folytathatja a küzdelmet a másodlagos fegyverével, feltéve, hogy az alkalmas pontszerzésre. Ha nem maradt pontszerzésre alkalmas fegyvere, és az időkereten belül nem tud cserefegyvert szerezni az eredeti fegyverstílushoz, az általános szabályok szerint kell eljárni (vö. [GEN-5.2.4], [GEN-6.12]): a vívó nem folytathatja a küzdelmet (kizárásra kerülhet a versenyszámból), a mérkőzést az ellenfél nyeri, a pontok rögzítése pedig a [GEN-6.12] szerint történik.
 
 **MIX-1.2.7**  
-**Fegyvercsere azonos fegyverstíluson belül:** Az elsődleges fegyverstílus a verseny során nem változtatható meg (lásd MIX-1.2.1), a másodlagos fegyver pedig csak mérkőzések között cserélhető (lásd MIX-1.2.3). Két fegyver akkor tekinthető azonos fegyverstílusúnak, ha pengetípusuk, hosszuk és kezelésmódjuk lényegében megegyezik; a markolat vagy a kézvédő (szerelék) kialakításának eltérése önmagában nem jelent eltérő fegyverstílust.  
+**Fegyvercsere azonos fegyverstíluson belül:** Az elsődleges fegyverstílus a verseny során nem változtatható meg (lásd MIX-1.2.1), a másodlagos fegyver pedig csak mérkőzések között cserélhető (lásd MIX-1.2.3). Két fegyver akkor tekinthető azonos fegyverstílusúnak, amennyiben a a két fegyver általános megnevezése (rapír, szablya stb.), a pengetípusuk (egyenes vagy íves), hosszuk, súlyuk 10%-os hibahatárral megegyezik; a markolat vagy a kézvédő (szerelék) kialakításának eltérése önmagában nem jelent eltérő fegyverstílust, ameddig a ugyanazt a biztonsági fokot követeli meg a fegyver szereléke a hozzá használt vívókesztyűtől (vö. [MIX-2.1]).  
 
 Azonos fegyverstílusnak minősül (a csere megengedett), például:  
 - Szalagos (swepthilt) rapír ↔ Kosaras (cuphilt) rapír.  
@@ -82,28 +82,28 @@ Az egykezes fegyverekkel a penge hegyével, élével, gerincével és lapjával 
 A kétkezes fegyverekkel a penge hegyével, élével, gerincével, lapjával, valamint kizárólag a markolatgombbal (pommel) lehet érvényes találatot elérni. A markolatgomb alatt kizárólag a markolat végén elhelyezkedő, erre a célra szolgáló markolatgombot kell érteni; amennyiben a fegyver kialakítása miatt nem rendelkezik markolatgombbal, a markolat legvégével hasonló módon lehet találatot adni. A markolatgombbal vagy a markolat legvégével végrehajtott ütés kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [LS-1.1.5], [LS-AB-1.1.6]).
 
 **MIX-1.3.3**  
-A fegyver szerelékét (keresztvas, kosár, kengyel/hárítóív, hárítógyűrű, csészevédő) elért érintés nem számít érvényes találatnak, és nem ér pontot. Az ilyen érintés a csörtét nem állítja meg és az akció folytatódik.
+A fegyver szerelékét (keresztvas, kosár, kengyel/hárítóív, hárítógyűrű, csészevédő) elért érintés nem számít érvényes találatnak, és nem ér pontot. Az ilyen érintés a küzdelmet nem állítja meg és az akció folytatódik.
 
 **MIX-1.3.4**
-A fegyver markolatát érő találat érvényesnek számít, ez kézfej találattal ekvivalens értékű.
+A fegyver markolatát érő találat érvényesnek számít, ez kézfej találattal egyenértékű.
 
 **MIX-1.3.5**  
 A penge nélküli fegyverekkel (pl. pajzs, köpeny) nem lehet pontot elérni; ezek kizárólag védekezésre, figyelemelterelésre és az ellenfél fegyverének kontrollálására használhatók.  
 
 **MIX-1.3.6**  
-A fegyvereket tilos eldobni (vö. [GEN-6.16.1]). Ez alól az egyetlen kivétel a köpeny, amely eldobható az ellenfél zavarása céljából. A fegyver eldobása 2. csoportos vétség (azonnali piros lap és az elért találat érvénytelenítése; vö. [DIS-4.1.11], [DIS-4.1.18] / 2.1), szándékos brutalitás vagy veszélyeztetés esetén pedig 4. csoportos vétség. A fegyver elejtését a [MIX-1.1.7]-[MIX-1.1.7.1] szerint kell büntetni.
+A fegyvereket tilos eldobni (vö. [GEN-6.16.1]). Ez alól az egyetlen kivétel a köpeny, amely eldobható az ellenfél zavarása céljából. Az ilyen vétség elkövetése esetén a vétkes vívó által adott találatot meg kell semmisíteni és a második csoportba tartozó büntetéssel (piros lap) kell sújtani ; (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.1); szándékos brutalitás vagy veszélyeztetés esetén pedig negyedik csoportba tartozó vétség kategóriájába esik. A fegyver elejtését a [MIX-1.1.7]-[MIX-1.1.7.1] szerint kell büntetni.
 
 **MIX-1.3.7**  
 **Rövid pengéjű egykezes fegyverek (50 cm vagy annál rövidebb penge):** A MIX-1.3.1-től eltérően ezekkel a fegyverekkel kizárólag szúrni szabad, ütni és vágni tilos. Mivel a kosár és a keresztvas túl közel van a penge vágóéléhez, az éllel történő támadás balesetveszélyes lenne. Érvényes találatot kizárólag a penge hegyével lehet elérni; a penge élével vagy lapjával elért érintés nem ér pontot.
 
 **MIX-1.3.7.1**  
-A vágás vagy ütés szándékos vagy veszélyes végrehajtása 1. csoportos vétség (vö. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), veszélyes, erőszakos vagy rosszindulatú akció esetén pedig 2. csoportos vétség (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.4), és az így elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
+A vágás vagy ütés szándékos vagy veszélyes végrehajtása az első csoportba tartozó vétség (vö. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), veszélyes, erőszakos vagy rosszindulatú akció esetén pedig második csoportba tartozó vétség (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.4), és az így elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
 
 ### Pontozás és Afterblow (Utántalálat)  
 <span id="MIX-1.4"></span>  
 
 **MIX-1.4.1**  
-Az Utántalálat (Afterblow) rendszer szabályai érvényesek minden csörtére, azonban az [LS-AB-1.1.4] pontban foglalt korlátozás (amely szerint a kétkezes fegyver egykezes fogással adott találat mindig 1 pontot ér) a Vegyes Fegyvernem kategóriában nem alkalmazandó; Mivel ebben a kategóriában a kétkezes fegyvereket a [MIX-1.1.4] pontnak megfelelően kell tartani, a találatok értékelésekor nincs különbség az egykezes és a kétkezes fogás között.
+Az Utántalálat (Afterblow) rendszer szabályai érvényesek minden küzdelemre, azonban az [LS-AB-1.1.4] pontban foglalt korlátozás (amely szerint a kétkezes fegyver egykezes fogással adott találat mindig 1 pontot ér) a Vegyes Fegyvernem kategóriában nem alkalmazandó; Mivel ebben a kategóriában a kétkezes fegyvereket a [MIX-1.1.4] pontnak megfelelően kell tartani, a találatok értékelésekor nincs különbség az egykezes és a kétkezes fogás között.
 
 **MIX-1.4.2**  
 **Kiemelt találati felület (Priority target) - 2 pont:** Fej, torzó, felkar.  
@@ -237,7 +237,7 @@ A pajzzsal nem lehet pontot szerezni, és a pajzzsal történő ütés tilos. A 
 **Pajzzsal végzett tolás:** A pajzzsal a kard vagy az ellenfél keze eltolható, az ezekkel történő ütés azonban tilos (vö. MIX-2.3.1). A pajzzsal az ellenfél testének tolása nem megengedett; ennek megszegése 1. csoportos vétség (vö. [GEN-6.5.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), és a vétkes vívó találatát érvényteleníteni kell (vö. [DIS-4.1.15]).
 
 **MIX-2.3.4**  
-Az ellenfél kezének pajzzsal történő eltolása a megfogással azonos elbírálás alá esik (lásd MIX-2.4.6 és MIX-2.4.7): a vezetőbíró megállítja a csörtét, és kizárólag a kéz eltolása után szinte azonnal induló találat tekinthető érvényesnek.  
+Az ellenfél kezének pajzzsal történő eltolása a megfogással azonos elbírálás alá esik (lásd MIX-2.4.6 és MIX-2.4.7): a vezetőbíró megállítja a küzdelmet, és kizárólag a kéz eltolása után szinte azonnal induló találat tekinthető érvényesnek.  
 
 **MIX-2.3.5**  
 **Két hárítófegyver (pl. két pajzs, pajzs és köpeny, vagy két köpeny):** Két hárítófegyver egyidejű használata engedélyezett. Mivel hárítófegyverrel (pajzs, köpeny) pontot szerezni nem lehet, két hárítófegyver esetén pont kizárólag akkor érhető el, ha az ellenfelet a vívó erőszakmentesen a pást határának teljes átlépésére kényszeríti (mindkét lábbal a páston kívülre).
@@ -279,7 +279,7 @@ Mozgó penge üres kézzel történő megfogása, megütése vagy hárítása (c
 A birkózás nem megengedett (Kettes szintű birkózó akció; a [GEN-6.3.1]-től eltérően a felek nem egyezhetnek meg ennek engedélyezésében), de egy pillanatra megfogható a másik vívó karja a találat könnyítése és/vagy védelem céljából (Első szintű birkózó akció). Kettes szintű birkózó akció kezdeményezése 1. csoportos vétség (vö. [GEN-6.9.3.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18] / 1.11), és a vétkes vívó találatát érvényteleníteni kell (vö. [DIS-4.1.15]). Amennyiben a megengedett karfogás után nem születik szinte azonnal találat, a vezetőbírónak meg kell állítania a csörtét. A másik kezét csavarni, rántani vagy rángatni tilos. Kizárólag egyetlen kontrollált tolás, húzás vagy a kar lefogás általi akadályozás engedélyezett.
 
 **MIX-2.4.7**  
-A bíró karfogás esetében azonnal megállítja a csörtét. Az „Állj" parancs kiadása előtti (a bíró észlelése és a parancs kiadása előtti) és legkésőbb a kar vagy fegyver kontrolljának pillanatában induló találati akció tekinthető érvényesnek.
+A bíró karfogás esetében azonnal megállítja a küzdelmet. Az „Állj" parancs kiadása előtti (a bíró észlelése és a parancs kiadása előtti) és legkésőbb a kar vagy fegyver kontrolljának pillanatában induló találati akció tekinthető érvényesnek.
 
 ## Vétségek és büntetések kiegészítő táblázata
 <span id="MIX-3"></span>

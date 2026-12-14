@@ -566,7 +566,7 @@ If a fencer steps completely beyond a boundary (both feet) without having scored
 On the first exit, the fencer receives a warning.  
 
 **GEN-6.11.5.2**  
-On any further exit in the same bout, the exiting competitor is penalised by a hit against them (the opponent receives the highest score available for a single hit), even if the competitor was not actually hit.  
+On any further exit in the same bout, the exiting competitor must be penalised with the highest point value available for a single action in the applicable weapon type, even if the competitor was not actually hit.  
 
 **GEN-6.11.6**  
 No penalty applies where a fencer leaves the boundary not intentionally but due to unexpected events or accidents (e.g. being pushed).  
