@@ -443,11 +443,11 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>  
       </td>  
-      <td>OFFENCE  
+      <td>VÉTSÉG
       </td>  
-      <td>ART.  
+      <td>CIKKELY
       </td>  
-      <td colspan="3" >PENALTY  
+      <td colspan="3" >BÜNTETÉS
       </td>  
     </tr>  
   </thead>  
@@ -456,7 +456,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
       <td>  
       </td>  
       <td>  
-        <h3>Non-presentation</h3>  
+        <h3>Meg nem jelenés</h3>
       </td>  
      <td>  
      </td>  
@@ -466,25 +466,25 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>0.1  
       </td>  
-      <td>Non presentation when called by the referee ten minutes before the time indicated for start of pool/bouts of direct elimination  
+      <td>Nem jelenik meg, amikor a bíró tíz perccel a csoportmérkőzés vagy az egyenes kieséses mérkőzés kezdete előtt felszólítja
       </td>  
       <td>  
       </td>  
-      <td colspan="3" bgcolor="#787878">Elimination from the tournament  
+      <td colspan="3" bgcolor="#787878">Kizárás a versenyből
       </td>  
     </tr>  
     <tr>  
       <td>0.2  
       </td>  
-      <td>Non presentation on the arena ready to fence when ordered by the referee. Three calls, with one minute intervals.  
+      <td>Nem jelenik meg vívásra készen a páston a bíró felszólítására. Három felszólítás egy percenkénti időközzel.
       </td>  
       <td>  
       </td>  
-      <td bgcolor="#E3D059">1st call  
+      <td bgcolor="#E3D059">Első felszólítás
       </td>  
-      <td bgcolor="#E36159">2nd call  
+      <td bgcolor="#E36159">Második felszólítás
       </td>  
-      <td bgcolor="#787878">Elim.  
+      <td bgcolor="#787878">Kizárás
       </td>  
     </tr>  
    </tbody>  
@@ -504,13 +504,13 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
       <td>  
       </td>  
       <td colspan="2" >  
-        <h3>1ST GROUP</h3>  
+        <h3>1. CSOPORT</h3>
       </td>  
-      <td>1st offence  
+      <td>1. vétség
       </td>  
-      <td>2nd offence  
+      <td>2. vétség
       </td>  
-      <td>3rd offence and subs.  
+      <td>3. és további vétség
       </td>  
     </tr>  
   </thead>  
@@ -518,21 +518,21 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.1  
       </td>  
-      <td>Leaving the arena without permission  
+      <td>Engedély nélküli távozás a pástból
       </td>  
       <td>  
       </td>  
-      <td rowspan="156" bgcolor="#E3D059">YELLOW  
+      <td rowspan="156" bgcolor="#E3D059">SÁRGA
       </td>  
-      <td rowspan="16" bgcolor="#E36159">RED  
+      <td rowspan="16" bgcolor="#E36159">PIROS
       </td>  
-      <td rowspan="16" bgcolor="#E36159">RED  
+      <td rowspan="16" bgcolor="#E36159">PIROS
       </td>  
     </tr>  
     <tr>  
       <td>1.2  
       </td>  
-      <td>Turning back on opponent  
+      <td>Hátat fordítás az ellenfélnek
       </td>  
       <td>  
       </td>  
@@ -540,7 +540,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.3  
       </td>  
-      <td>Covering/substitution of valid target  
+      <td>Érvényes találati felület takarása vagy helyettesítése
       </td>  
       <td>  
       </td>  
@@ -548,7 +548,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.4  
       </td>  
-      <td>Interruption of the bout without valid reason  
+      <td>A mérkőzés indokolatlan megszakítása
       </td>  
       <td>  
       </td>  
@@ -556,7 +556,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.5  
       </td>  
-      <td>Attacking forbidden targets (back of the head, spine, foot, back of the knee). Hit with crossguard. Attack with the dagger in rapier. Wrestling in rapier.  
+      <td>Tiltott célpont támadása (fejtető hátulja, gerinc, lábfej, térdhajlat). Keresztvassal történő találat. Tőrrel történő támadás rapírban. Birkózás rapírban.
       </td>  
       <td>  
       </td>  
@@ -564,7 +564,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.6  
       </td>  
-      <td>Clothing/equipment nonconforming. Absence of regulation weapon  
+      <td>Nem szabályos ruha vagy felszerelés. Szabályos fegyver hiánya
       </td>  
       <td>  
       </td>  
@@ -572,7 +572,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.7  
       </td>  
-      <td>Hitting the arena floor with an uncontrolled action  
+      <td>Irányíthatatlan akcióval a pástra ütés
       </td>  
       <td>  
       </td>  
@@ -580,7 +580,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.8  
       </td>  
-      <td>Refusal to obey the referee (including actions before “Fence!” or after “Halt!”)  
+      <td>A bíró utasításának megtagadása (beleértve a „Vívjatok!” előtt vagy az „Állj!” után végrehajtott akciókat)
       </td>  
       <td>  
       </td>  
@@ -588,7 +588,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.9  
       </td>  
-      <td>Disorderly fencing *; taking off mask before the Referee calls 'Halt!'; dressing or undressing in the arena  
+      <td>Rendellenes vívás *; maszk levétele, mielőtt a bíró „Állj!”-ot parancsolna; öltözés vagy vetkőzés a páston
       </td>  
       <td>  
       </td>  
@@ -596,7 +596,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.10  
       </td>  
-      <td>Irregular moves in the arena *; throwing the opponent by lifting their both of their feet off the ground *  
+      <td>Szabálytalan mozgás a páston *; ellenfél felrúgása úgy, hogy mindkét lába eltávolodik a talajtól *
       </td>  
       <td>  
       </td>  
@@ -604,7 +604,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.11  
       </td>  
-      <td>Initiating wrestling/grappling actions when the opponent did not agree to wrestle in the match *  
+      <td>Birkózó vagy fogásos akció kezdeményezése, ha az ellenfél nem egyezett bele a mérkőzésben *
       </td>  
       <td>  
       </td>  
@@ -612,7 +612,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.12  
       </td>  
-      <td>Unjustified appeal  
+      <td>Alaptalan óvás
       </td>  
       <td>  
       </td>  
@@ -620,7 +620,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.13  
       </td>  
-      <td>Hitting with the fists (or any other bodyparts O.o ) and kicking *  
+      <td>Öklökkel (vagy más testrésszel) ütés és rúgás *
       </td>  
       <td>  
       </td>  
@@ -628,7 +628,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.14  
       </td>  
-      <td>Removing the opponent‘s mask or any other protective equipment. *  
+      <td>Az ellenfél maszkjának vagy más védőfelszerelésének eltávolítása. *
       </td>  
       <td>  
       </td>  
@@ -636,7 +636,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.15  
       </td>  
-      <td>Losing or dropping the cloak during a rapier bout  
+      <td>Köpeny elvesztése vagy elejtése rapír mérkőzésen
       </td>  
       <td>  
       </td>  
@@ -644,11 +644,27 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>1.15  
       </td>  
-      <td>Entering the Arena enclosure without the Referee’s permission +  
+      <td>Belépés a pást területére a versenybíró engedélye nélkül +
       </td>  
       <td>  
       </td>  
     </tr>  
+    <tr>
+      <td>1.16
+      </td>
+      <td>Fegyver véletlen elejtése
+      </td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>1.17
+      </td>
+      <td>Mozgó penge megfogása, ütése vagy hárítása az üres kézzel *
+      </td>
+      <td>
+      </td>
+    </tr>
   </tbody>  
 </table>  
 
@@ -666,13 +682,13 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
       <td>  
       </td>  
       <td colspan="2" >  
-        <h3>2ND GROUP</h3>  
+        <h3>2. CSOPORT</h3>
       </td>  
-      <td>1st offence  
+      <td>1. vétség
       </td>  
-      <td>2nd offence  
+      <td>2. vétség
       </td>  
-      <td>3rd offence and subs.  
+      <td>3. és további vétség
       </td>  
     </tr>  
     </thead>  
@@ -680,21 +696,21 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>2.1  
       </td>  
-      <td>Throwing the weapon *  
+      <td>Fegyver szándékos elejtése a vívómenet során; fegyver eldobása (köpeny kivételével) *
       </td>  
       <td>  
       </td>  
-      <td rowspan="4" bgcolor="#E36159">RED  
+      <td rowspan="4" bgcolor="#E36159">PIROS
       </td>  
-      <td rowspan="4" bgcolor="#E36159">RED  
+      <td rowspan="4" bgcolor="#E36159">PIROS
       </td>  
-      <td rowspan="4" bgcolor="#E36159">RED  
+      <td rowspan="4" bgcolor="#E36159">PIROS
       </td>  
     </tr>  
     <tr>  
       <td>2.2  
       </td>  
-      <td>Demanding a break for claimed injury/cramp unjustified by the doctor  
+      <td>Orvos által indokolatlannak ítélt sérülés vagy görcs miatt szünet kérése
       </td>  
       <td>  
       </td>  
@@ -702,7 +718,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>2.3  
       </td>  
-      <td>Absence of equipment control marks *  
+      <td>Felszerelésellenőrzési jelzés hiánya *
       </td>  
       <td>  
       </td>  
@@ -710,7 +726,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>2.4  
       </td>  
-      <td>Dangerous, violent or vindictive action. * Attack with the dagger in rapier bouts. *  
+      <td>Veszélyes, erőszakos vagy rosszindulatú akció. * Rapírban tőrrel történő támadás. *
       </td>  
       <td>  
       </td>  
@@ -731,11 +747,11 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
       <td>  
       </td>  
       <td colspan="2" >  
-        <h3>3RD GROUP</h3>  
+        <h3>3. CSOPORT</h3>
       </td>  
-      <td>1st offence  
+      <td>1. vétség
       </td>  
-      <td>2nd offence  
+      <td>2. vétség
       </td>  
     </tr>  
   </thead>  
@@ -743,47 +759,47 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>3.1  
       </td>  
-      <td>Fencer disturbing order when in the arena. In the most serious cases the Referee may award a black card immediately.  
+      <td>A vívó a páston megzavarja a rendet. A legsúlyosabb esetekben a bíró azonnal fekete lapot adhat.
       </td>  
       <td>  
       </td>  
-      <td bgcolor="#E36159">RED<sup>4</sup> (even if the fencer at fault has already received a Red Card as a result of offenses in the 1st or 2nd groups)  
+      <td bgcolor="#E36159">PIROS<sup>4</sup> (akkor is, ha a vétkes vívó már kapott piros lapot az 1. vagy 2. csoportba tartozó vétség miatt)
       </td>  
-      <td rowspan="2" bgcolor="#787878">BLACK<sup>1 </sup>(only after the fencer has committed another offence in this third group.)  
+      <td rowspan="2" bgcolor="#787878">FEKETE<sup>1 </sup>(csak akkor, ha a vívó ezen harmadik csoportba tartozó másik vétséget követett el.)
       </td>  
     </tr>  
     <tr>  
       <td>3.2  
       </td>  
-      <td>Dishonest fencing *  
+      <td>Nem becsületes vívás *
       </td>  
       <td>  
       </td>  
-      <td bgcolor="#E36159">RED  
+      <td bgcolor="#E36159">PIROS
       </td>  
     </tr>  
     <tr>  
       <td>3.3  
       </td>  
-      <td>Any person not in arena disturbing order. In the most serious cases the Referee may award a black card immediately.  
+      <td>A páston kívüli személy megzavarja a rendet. A legsúlyosabb esetekben a bíró azonnal fekete lapot adhat.
       </td>  
       <td>  
       </td>  
-      <td bgcolor="#E3D059">YELLOW<sup>4</sup> (valid for the whole of the competition)  
+      <td bgcolor="#E3D059">SÁRGA<sup>4</sup> (az egész versenyre érvényes)
       </td>  
-      <td bgcolor="#787878">BLACK<sup>3</sup>  
+      <td bgcolor="#787878">FEKETE<sup>3</sup>
       </td>  
     </tr>  
     <tr>  
       <td>  
       </td>  
-      <td>Offence against sportsmanship * - In the most serious cases the Referee may award a black card immediately.  
+      <td>Sportszerűtlenség elleni vétség * - A legsúlyosabb esetekben a bíró azonnal fekete lapot adhat.
       </td>  
       <td>  
       </td>  
-      <td bgcolor="#E3D059">YELLOW  
+      <td bgcolor="#E3D059">SÁRGA
       </td>  
-      <td bgcolor="#787878">BLACK <sup>1 or 2</sup>  
+      <td bgcolor="#787878">FEKETE <sup>1 vagy 2</sup>
       </td>  
     </tr>  
   </tbody>  
@@ -801,9 +817,9 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
       <td>  
       </td>  
       <td colspan="2" >  
-        <h3>4TH GROUP</h3>  
+        <h3>4. CSOPORT</h3>
       </td>  
-      <td>1st offence  
+      <td>1. vétség
       </td>  
     </tr>  
    </thead>  
@@ -811,17 +827,17 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>4.1  
       </td>  
-      <td>Deliberate brutality. Throwing the opponent onto their head *. Neck-wrenching and small-joint manipulation techniques. * Failing to stop dangerous submission holds before full application (both competitors may be penalised, the victim as well if he/she did not submit). * Throwing the dagger at the opponent in rapier bouts *  
+      <td>Szándékos brutalitás. Ellenfél fejre dobása *. Nyakcsavarás és kisízületi feszítő technikák. * Veszélyes feszítőfogás teljes alkalmazása előtt a feladásra való felszólítás elmulasztása (mindkét versenyző büntethető, az áldozat is, ha nem adta meg magát). Fegyver (köpeny kivételével) szándékos brutalitással vagy veszélyeztetéssel történő eldobása *
       </td>  
       <td>  
       </td>  
-      <td rowspan="5" bgcolor="#787878">BLACK  
+      <td rowspan="5" bgcolor="#787878">FEKETE
       </td>  
     </tr>  
     <tr>  
       <td>4.2  
       </td>  
-      <td>Causing injury or threat of injury with equipment non-conforming to the Rules without or with imitated / transferred weapon control marks.  
+      <td>Sérülés vagy sérülésveszély okozása a szabályoknak nem megfelelő felszereléssel, hamisított vagy áthelyezett fegyverellenőrzési jelzés mellett vagy anélkül.
       </td>  
       <td>  
       </td>  
@@ -829,7 +845,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>4.3  
       </td>  
-      <td>Offence against sportsmanship  
+      <td>Sportszerűtlenség elleni vétség
       </td>  
       <td>  
       </td>  
@@ -837,7 +853,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>4.4  
       </td>  
-      <td>Refusal of a fencer to fence another competitor properly entered  
+      <td>A szabályosan benevezett ellenféllel való megmérkőzés megtagadása
       </td>  
       <td>  
       </td>  
@@ -845,7 +861,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>4.5  
       </td>  
-      <td>Profiting from collusion, favouring an opponent  
+      <td>Összejátszásból előny szerzés vagy ellenfél támogatása
       </td>  
       <td>  
       </td>  
@@ -861,44 +877,43 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
   <thead>  
     <tr>  
       <td colspan="2">  
-        <h3>EXPLANATIONS</h3>  
+        <h3>MAGYARÁZAT</h3>
       </td>  
     </tr>  
   </thead>  
   <tbody>  
     <tr>  
       <td>*</td>  
-      <td>Annulling of any hit scored by the competitor at fault</td>  
+      <td>A vétkes versenyző által elért találat megsemmisítése</td>
     </tr>  
     <tr>  
       <td>+</td>  
-      <td>Special YELLOW CARD for the whole team and valid for the whole team  
-match. If, during the same team match, a fencer commits an offence of the  
-1st group the Referee penalises with a RED CARD each time.</td>  
+      <td>Különleges SÁRGA LAP a teljes csapat számára, amely az egész csapatmérkőzésre érvényes.
+Ha ugyanazon csapatmérkőzésen egy vívó az 1. csoportba tartozó vétséget követ el, a bíró minden alkalommal PIROS LAPot ad.</td>
     </tr>  
     <tr>  
-      <td bgcolor="#E3D059">YELLOW CARD  
+      <td bgcolor="#E3D059">SÁRGA LAP
       </td>  
-      <td>Warning valid for the bout. If a competitor commits an offence of the 1st group after having been penalized with a RED CARD, for whatever reason, he/she receives a further RED CARD.  
-      </td>  
-    </tr>  
-    <tr>  
-      <td bgcolor="#E36159">RED CARD  
-      </td>  
-      <td>Penalty hit  
+      <td>A mérkőzésre érvényes figyelmeztetés. Ha a versenyző az 1. csoportba tartozó vétséget követ el, miután bármilyen okból piros lapot kapott, további piros lapot kap.
       </td>  
     </tr>  
     <tr>  
-      <td bgcolor="#787878">BLACK CARD  
+      <td bgcolor="#E36159">PIROS LAP
       </td>  
-      <td>Exclusion from the competition, suspension from the remainder of the tournament.  
-     Possible suspension from future events organised by the Federation or the Organiser.  
-     A competitor only receives a BLACK CARD in the 3rd group if the offender previously committed an offence in this Third Group (demonstrated by a RED CARD).  
+      <td>Büntető találat
+      </td>  
+    </tr>  
+    <tr>  
+      <td bgcolor="#787878">FEKETE LAP
+      </td>  
+      <td>Versenyből való kizárás, a verseny további részéből való felfüggesztés.
+     A szövetség vagy a szervező által rendezett jövőbeni versenyekből való felfüggesztés is lehetséges.
+     A versenyző csak akkor kap fekete lapot a 3. csoportban, ha már elkövetett vétséget ebben a csoportban (piros lappal bizonyítva).
      <p>  
-     <p>1. Exclusion from competition  
-     <p>2. Exclusion from tournament  
-     <p>3. Expulsion from venue  
-     <p>4. In serious cases, the referee may exclude/expel immediately  
+     <p>1. Versenyből való kizárás
+     <p>2. Versenyszámból való kizárás
+     <p>3. Helyszínről való eltávolítás
+     <p>4. Súlyos esetben a bíró azonnal kizárhatja vagy eltávolíthatja a versenyzőt
      </td>  
     </tr>  
   </tbody>  
