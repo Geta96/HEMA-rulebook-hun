@@ -58,7 +58,7 @@ Ha egy fegyver a mérkőzés során meghibásodik, a vívó kicserélheti azt eg
 Ha a vívó a bíró által biztosított, legfeljebb 5 perces csereidőn belül (vö. [GEN-5.2.4]) nem tudja kicserélni a fő fegyverét, folytathatja a küzdelmet a másodlagos fegyverével, feltéve, hogy az alkalmas pontszerzésre. Ha nem maradt pontszerzésre alkalmas fegyvere, és az időkereten belül nem tud cserefegyvert szerezni az eredeti fegyverstílushoz, az általános szabályok szerint kell eljárni (vö. [GEN-5.2.4], [GEN-6.12]): a vívó nem folytathatja a küzdelmet (kizárásra kerülhet a versenyszámból), a mérkőzést az ellenfél nyeri, a pontok rögzítése pedig a [GEN-6.12] szerint történik.
 
 **MIX-1.2.7**  
-**Fegyvercsere azonos fegyverstíluson belül:** Az elsődleges fegyverstílus a verseny során nem változtatható meg (lásd MIX-1.2.1), a másodlagos fegyver pedig csak mérkőzések között cserélhető (lásd MIX-1.2.3). Két fegyver akkor tekinthető azonos fegyverstílusúnak, amennyiben a a két fegyver általános megnevezése (rapír, szablya stb.), a pengetípusuk (egyenes vagy íves), hosszuk, súlyuk 10%-os hibahatárral megegyezik; a markolat vagy a kézvédő (szerelék) kialakításának eltérése önmagában nem jelent eltérő fegyverstílust, ameddig a ugyanazt a biztonsági fokot követeli meg a fegyver szereléke a hozzá használt vívókesztyűtől (vö. [MIX-2.1]).  
+**Fegyvercsere azonos fegyverstíluson belül:** Az elsődleges fegyverstílus a verseny során nem változtatható meg (lásd MIX-1.2.1), a másodlagos fegyver pedig csak mérkőzések között cserélhető (lásd MIX-1.2.3). Két fegyver akkor tekinthető azonos fegyverstílusúnak, amennyiben a két fegyver általános megnevezése (rapír, szablya stb.), a pengetípusuk (egyenes vagy íves), hosszuk, súlyuk 10%-os hibahatárral megegyezik; a markolat vagy a kézvédő (szerelék) kialakításának eltérése önmagában nem jelent eltérő fegyverstílust, ameddig ugyanazt a biztonsági fokot követeli meg a fegyver szereléke a hozzá használt vívókesztyűtől (vö. [MIX-2.1]).
 
 Azonos fegyverstílusnak minősül (a csere megengedett), például:  
 - Szalagos (swepthilt) rapír ↔ Kosaras (cuphilt) rapír.  
@@ -79,7 +79,7 @@ Határesetekben a vezetőbíró a szabályrendszer logikája alapján döntheti 
 Az egykezes fegyverekkel a penge hegyével, élével, gerincével és lapjával is lehet érvényes találatot elérni.  
 
 **MIX-1.3.2**  
-A kétkezes fegyverekkel a penge hegyével, élével, gerincével, lapjával, valamint kizárólag a markolatgombbal (pommel) lehet érvényes találatot elérni. A markolatgomb alatt kizárólag a markolat végén elhelyezkedő, erre a célra szolgáló markolatgombot kell érteni; amennyiben a fegyver kialakítása miatt nem rendelkezik markolatgombbal, a markolat legvégével hasonló módon lehet találatot adni. A markolatgombbal vagy a markolat legvégével végrehajtott ütés kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [MIX-1.4.2.3]).
+A kétkezes fegyverekkel a penge hegyével, élével, gerincével, lapjával, valamint kizárólag a markolatgombbal (pommel) lehet érvényes találatot elérni. A markolatgomb alatt kizárólag a markolat végén elhelyezkedő, erre a célra szolgáló markolatgombot kell érteni; amennyiben a fegyver kialakítása miatt nem rendelkezik markolatgombbal, a markolat legvégével hasonló módon lehet találatot adni. A markolatgombbal vagy a markolat legvégével végrehajtott ütés kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [MIX-1.4.4.3]).
 
 **MIX-1.3.3**  
 A fegyver szerelékét (keresztvas, kosár, kengyel/hárítóív, hárítógyűrű, csészevédő) elért érintés nem számít érvényes találatnak, és nem ér pontot. Az ilyen érintés a küzdelmet nem állítja meg és az akció folytatódik.
@@ -124,7 +124,7 @@ A csípő vonala választja el a test és lábtalálatok zónáját.
 **MIX-1.4.3.2**
 A könyék az alkarhoz tartozik, így a könyékvédőre érkező vágások Egyszerű, 1 pontos találatnak minősülnek
 
-(Tipp: A könyékvédőre érkező ütéseknek jelegzetes műanyagos hangja, kétség esetén ez a hang vagy a hiánya is segíthet eldönteni a találat helyét.)
+(Tipp: A könyékvédőre érkező ütéseknek jellegzetes műanyagos hangja, kétség esetén ez a hang vagy a hiánya is segíthet eldönteni a találat helyét.)
 
 **MIX-1.4.3.3**
 A szemből érkező szúrások a könyékvédő pántja fölött Kiemelt, 2 pontos találatnak minősülnek
@@ -234,7 +234,7 @@ Egy találat utántalálatnak minősül, és csökkenti az eredeti találat ért
 **MIX-1.5.3.2**
 A szabályalkalmazás egységessége érdekében a vezetőbíró az alábbi, megfigyelhető események alapján állapítja meg a vívómenet jól érzékelhető megszakadását:  
 
-- A versenybíró az első találat észlelésekor megállítja a küzdelmet, olyan akciókat amiket a küzdelem megállítása után intítottak, érvénytelenné kell nyilvánítani, ezek a fegyelmi vétségek első csoportjába tartoznak (az előtalálat észlelés és 'Állj!' kiadása alatt eltelt időben érvényes utántalálatok indíthatóak) (v.ö. Általános/A mérkőzés menete).  
+- A versenybíró az első találat észlelésekor megállítja a küzdelmet, olyan akciókat amiket a küzdelem megállítása után indítottak, érvénytelenné kell nyilvánítani, ezek a fegyelmi vétségek első csoportjába tartoznak (az előtalálat észlelés és 'Állj!' kiadása alatt eltelt időben érvényes utántalálatok indíthatóak) (vö. Általános/A mérkőzés menete).  
 - Jól érzékelhető időbeli különbség áll fenn, ha a két találat között bármely az alábbiak közül megfigyelhető:  
     - a fegyver egyértelmű visszahúzása, visszaemelése, vagy a fenyegetés visszavonása  
     - következő lépés megkezdése az utánvágás, -szúrás helyett vagy előtt  
@@ -267,7 +267,7 @@ Ha egy menetben történik egy elő- és egy utántalálat, és az utántalálat
 
 ## Felszerelés  
 <span id="MIX-2"></span>  
-A felszerelések (védőfelszerelések és fegyverek) szabályai következnek az alábbiakban. Végsősoron minden felszerelés egyéni elbíráláson esik át, és amennyiben a verseny keretei között nem itéltetik biztonságosnak az adott felszerelés használata, az akkor is kizárható a versenyről, ha egyébként az a szabály megfogalmazásának megfelel.
+A felszerelések (védőfelszerelések és fegyverek) szabályai következnek az alábbiakban. Végső soron minden felszerelés egyéni elbíráláson esik át, és amennyiben a verseny keretei között nem ítéltetik biztonságosnak az adott felszerelés használata, az akkor is kizárható a versenyről, ha egyébként az a szabály megfogalmazásának megfelel.
 
 ### Kéz- és testvédelem  
 <span id="MIX-2.1"></span>  
@@ -285,7 +285,7 @@ Nehéz, kemény burkolatú, merev műanyaggal vagy más sűrű, ütésálló any
 **MIX-2.1.3**  
 **Szablya szintű kesztyű (Saber Level Glove):**  
 Könnyebb, mozgékonyabb kesztyű beépített ütésvédelemmel (kemény lemezek, vastag ütésálló hab, vagy több réteg edzett bőr), amely a kard fém kosarára támaszkodik a kéz tényleges védelmében. A kemény ujjhegyvédelem kötelező, mivel a kard markolata azt a részt nem védi.  
-*Példák:* Fenince Glove, HF Armory Firestone, HF Armory Black Knight Saber, Red Dragon.  
+*Példák:* Fencing Glove, HF Armory Firestone, HF Armory Black Knight Saber, Red Dragon.  
 Ezek a kesztyűk csak akkor használhatók, ha a fegyver markolatvédője a legtöbb lehetséges vágásszög ellen védi a kezet.  
 
 **MIX-2.1.4**  
@@ -293,7 +293,7 @@ Ezek a kesztyűk csak akkor használhatók, ha a fegyver markolatvédője a legt
 Olyan bőr vagy textil kesztyűk (tartalmazhatnak szúrásálló réteget), amelyek nyújthatnak némi ütésállóságot, de erős, közvetlen ütések esetén nem képesek megelőzni a sérüléseket. A legtöbb fegyver markolatvédelme sem nyújt olyan takarást, hogy ezen kesztyűk használata biztonságosnak minősüljön. A legtöbb fegyverhez tilos a használatuk!  
 Kizárólag **kivételes** esetekben engedélyezettek, amikor a fegyver teljesen lefedi a kezet (pl. broadsword a kézfejet 5 irányból körbeölelő kosárral; nagy pajzsok, ahol a kéz távol van a pajzs szélétől és pajzsdudor védi).  
 Ezen kesztyűk nem használhatóak a komplex markolatú rapírokhoz és a kosaras szablyákhoz sem.
-Ezen kesztyűk nem biztosínak megfelelő csuklóvédelmet így csak akkor használhatóak, ha a fegyver (pajzs), vagy egyéb védőfelszerelés megfelő védelmet nyújt a csuklónak.
+Ezen kesztyűk nem biztosítanak megfelelő csuklóvédelmet, így csak akkor használhatók, ha a fegyver (pajzs), vagy egyéb védőfelszerelés megfelelő védelmet nyújt a csuklónak.
 Ezen kesztyűk használata a versenyen kizárólag speciális esetekben a főszervezők előzetes beleegyezésével lehetséges.
 *Példák:* PBT Rapír kesztyűk, motoros kesztyűk.  
 
@@ -335,7 +335,13 @@ A fegyvereket a gyártó által tervezett állapotban kell használni; karakteri
 - **Maximális keresztvas hossz:** 32 cm  
 - **Hárítógyűrű / komplex kosár / csészevédő / szablyakosár maximális átmérője:** 16 cm  
 - **Súlypont (PoB):** 5-15 cm között  
-- **Tömeg:** 700–1450 gramm (az aszimmetrikus párosítások biztonságáért ez felülírja a [GEN-5.2.5.12]–[GEN-5.2.5.13] pontokban szereplő magasabb hosszúkard-tömeghatárokat)
+- **Tömeg:** 700–1450 gramm. 
+
+**MIX-2.2.5.1**  
+A rövid pengéjű egykezes fegyverekre (például tőrökre, penge 50cm-ig) nincs alsó súlyhatár. 
+
+**MIX-2.2.5.2**  
+Az aszimmetrikus párosítások biztonságáért ez felülírja a [GEN-5.2.5.12]–[GEN-5.2.5.13] pontokban szereplő magasabb hosszúkard-tömeghatárokat.
 
 **MIX-2.2.6**  
 **Penge rugalmassága (flexibilitása):** (A keresztvastól való nyomással számítva, a penge jelentős meghajlásáig)  
@@ -363,7 +369,7 @@ A pajzs struktúrájának anyaga lehet: acél, fa, kemény műanyag. A pajzsot o
 A pajzzsal nem lehet pontot szerezni, és a pajzzsal történő ütés tilos. A pajzzsal való ütés 2. csoportos vétség (azonnali piros lap; vö. [DIS-4.1.11], [DIS-4.1.18] / 2.4), és az ezzel összefüggésben elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
 
 **MIX-2.3.3**  
-**Pajzzsal végzett tolás:** A pajzzsal a kard vagy az ellenfél keze eltolható, az ezekkel történő ütés azonban tilos (vö. MIX-2.3.1). A pajzzsal az ellenfél testének tolása nem megengedett; ennek megszegése 1. csoportos vétség (vö. [GEN-6.5.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), és a vétkes vívó találatát érvényteleníteni kell (vö. [DIS-4.1.15]).
+**Pajzzsal végzett tolás:** A pajzzsal a kard vagy az ellenfél keze eltolható, az ezekkel történő ütés azonban tilos (vö. [MIX-2.3.2]). A pajzzsal az ellenfél testének tolása nem megengedett; ennek megszegése 1. csoportos vétség (vö. [GEN-6.5.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), és a vétkes vívó találatát érvényteleníteni kell (vö. [DIS-4.1.15]).
 
 **MIX-2.3.4**  
 Az ellenfél kezének pajzzsal történő eltolása a megfogással azonos elbírálás alá esik (lásd MIX-2.4.6 és MIX-2.4.7): a vezetőbíró megállítja a küzdelmet, és kizárólag a kéz eltolása után szinte azonnal induló találat tekinthető érvényesnek.  
@@ -373,7 +379,7 @@ Az ellenfél kezének pajzzsal történő eltolása a megfogással azonos elbír
 Az ellenfél testkontakt használatával történő kitolása, kilökése vagy fellökése a pástról tilos. A pástról való testkontaktmentes területfoglalással való kiszorítása az ellenfélnek minden vívó számára elérhető eszköz fegyvernemtől függetlenül, így a két hárítófegyverrel történő kitolás nem jelent előnyt a másik vívóval szemben. A vívó első kilépése figyelmeztetést von maga után, a további kilépések esetén a kiszorító vívó az egyetlen találatért kiosztható legnagyobb pontot kapja (vö. [GEN-6.11.5]).  
 
 **MIX-2.3.6**  
-Amennyiben a két hárítófegyver egyike alkarra erősíthető (pl. alkarra szíjazott pajzs), a vívó mellé egy egykezes fegyvert is foghat. A kezelhetőség miatt ebben az esetben kizárólag rövid vagy rövid pengéjű egykezes fegyver (80 cm vagy annál rövidebb penge) használata engedélyezett.  
+Amennyiben a két hárítófegyver egyike alkarra erősíthető (pl. alkarra szíjazott pajzs), a vívó mellé egy egykezes fegyvert is foghat. A kezelhetőség miatt ebben az esetben kizárólag rövid vagy közepes pengéjű egykezes fegyver (80 cm vagy annál rövidebb penge) használata engedélyezett.  
 
 **MIX-2.3.7**  
 **Köpeny:**  

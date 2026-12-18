@@ -288,7 +288,7 @@ A heavy glove with a hard shell made of rigid plastic or another dense, impact-r
 **MIX-2.1.3**
 **Sabre Level Glove:**
 A lighter, more mobile glove with built-in impact protection (hard plates, thick impact-resistant foam, or multiple layers of hardened leather) that relies on the sword's metal basket to provide actual hand protection. Hard fingertip protection is mandatory, as the sword grip does not protect that part of the hand.
-*Examples:* Fenince Glove, HF Armory Firestone, HF Armory Black Knight Saber, Red Dragon.
+*Examples:* Fencing Glove, HF Armory Firestone, HF Armory Black Knight Saber, Red Dragon.
 These gloves may only be used if the weapon's hand guard protects the hand against most possible cutting angles.
 
 **MIX-2.1.4**
@@ -338,7 +338,13 @@ Weapons must be used in the condition designed by the manufacturer; altering the
 - **Maximum crossguard length:** 32 cm
 - **Maximum diameter of parrying ring / complex basket / cup guard / sabre basket:** 16 cm
 - **Point of balance (PoB):** 5–15 cm
-- **Weight:** 700–1450 g (for safety in asymmetrical matchups, this overrides the higher longsword mass limits in [GEN-5.2.5.12]–[GEN-5.2.5.13])
+- **Weight:** 700–1450 g. 
+
+**MIX-2.2.5.1**
+Short-bladed one-handed weapons (for example, daggers, blade shorter than 50cm) have no lower weight limit. 
+
+**MIX-2.2.5.2**
+For safety in asymmetrical matchups, this overrides the higher longsword mass limits in [GEN-5.2.5.12]–[GEN-5.2.5.13].
 
 **MIX-2.2.6**
 **Blade flexibility:** (Measured by applying pressure from the crossguard until the blade bends significantly.)
@@ -366,7 +372,7 @@ The shield's structure may be made of steel, wood, or hard plastic. It may optio
 No points may be scored with a shield, and striking with a shield is prohibited. Striking with a shield is a second-group offence (immediate red card; cf. [DIS-4.1.11], [DIS-4.1.18] / 2.4), and any hit scored in connection with it is annulled (cf. [DIS-4.1.15]).
 
 **MIX-2.3.3**
-**Pushing with a shield:** A sword or the opponent's hand may be pushed aside with a shield, but striking them with it is prohibited (cf. MIX-2.3.1). Pushing the opponent's body with a shield is not permitted; doing so is a first-group offence (cf. [GEN-6.5.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), and any hit scored by the fencer at fault is annulled (cf. [DIS-4.1.15]).
+**Pushing with a shield:** A sword or the opponent's hand may be pushed aside with a shield, but striking them with it is prohibited (cf. [MIX-2.3.2]). Pushing the opponent's body with a shield is not permitted; doing so is a first-group offence (cf. [GEN-6.5.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), and any hit scored by the fencer at fault is annulled (cf. [DIS-4.1.15]).
 
 **MIX-2.3.4**
 Pushing the opponent's hand aside with a shield is judged in the same way as grabbing it (see MIX-2.4.6 and MIX-2.4.7): the Head Referee stops the bout, and only a hit initiated almost immediately after the hand is pushed aside is considered valid.
@@ -376,7 +382,7 @@ Pushing the opponent's hand aside with a shield is judged in the same way as gra
 Pushing, shoving, or knocking the opponent off the piste using body contact is prohibited. Contactless displacement off the piste by occupation of space is available to every fencer regardless of weapon category, so pushing an opponent with two parrying weapons does not give that fencer an advantage over the other. A fencer’s first step off the piste results in a warning; subsequent instances award the highest score available for a single hit to the opponent (cf. [GEN-6.11.5]).
 
 **MIX-2.3.6**
-If one of the two parrying weapons can be attached to the forearm (for example, a shield strapped to the forearm), the fencer may also hold a one-handed weapon. For manageability, only a short or short-bladed one-handed weapon (blade length of 80 cm or less) may be used in this case.
+If one of the two parrying weapons can be attached to the forearm (for example, a shield strapped to the forearm), the fencer may also hold a one-handed weapon. For manageability, only a short- or medium-bladed one-handed weapon (blade length of 80 cm or less) may be used in this case.
 
 **MIX-2.3.7**
 **Cloak:**

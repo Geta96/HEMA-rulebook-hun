@@ -172,7 +172,7 @@ Ha egy csapat nem jelenik meg egy másik csapat ellen, akkor a következőként 
  - ha az első mérkőzésén nem jelenik meg, úgy kell kezelni, mintha egyáltalán nem venne részt a versenyen.  
 
 **ORG-2.3.19**  
-A csapatversenyek idő és pontszám kereteire vonatkozó szabályokat lásd: '03-általános'/'Csapatmérkőzések'  
+A csapatversenyek idő és pontszám kereteire vonatkozó szabályokat lásd: '01-általános'/'Csapatmérkőzések'  
 
 ### Értékelés  
 <span id="ORG-2.4"></span>  

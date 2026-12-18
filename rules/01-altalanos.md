@@ -250,7 +250,7 @@ Nem minősül tiltott módosításnak:
 - a rozsda vagy az éles, csorbult részek javítása, csiszolása;
 - a fegyver eredeti gyártója által végzett javítás vagy módosítás.
 
-Az egyes pástok vezető bírói a fegyvereket biztonsági okból továbbra is bármikor újra ellenőrizhetik, és nagyobb sérülés esetén kitilthatják a versenyről. A vívó fegyverének kitiltása után a bíró legfeljebb 5 percnyi időt hagyhat annak cseréjére. Ha a vívó nem tud ennek eleet tenni a fenti időkereten belül, akkor nem foytathatja a versenyzést, kizárásra kerülhet a versenyszámból.
+Az egyes pástok vezető bírói a fegyvereket biztonsági okból továbbra is bármikor újra ellenőrizhetik, és nagyobb sérülés esetén kitilthatják a versenyről. A vívó fegyverének kitiltása után a bíró legfeljebb 5 percnyi időt hagyhat annak cseréjére. Ha a vívó nem tud ennek eleget tenni a fenti időkereten belül, akkor nem foytathatja a versenyzést, kizárásra kerülhet a versenyszámból.
 
 **GEN-5.2.5**  
 #### Hosszúkard  
