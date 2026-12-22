@@ -492,18 +492,20 @@ Level Two wrestling actions may be allowed within a bout only if **both fencers 
 <span id="GEN-6.9.4"></span>  
 
 **GEN-6.9.4.1**  
-Actions intended to establish a grip or control are classified as Level One actions. A fencer may perform these actions using only their arm.
+Actions that restrict the movement of the opponent's arm, hand, or weapon by gripping are classified as Level One (light) wrestling actions. A fencer may perform these actions only with their hand. (Ref: see the articles below concerning gripping the arm, hand, or weapon.)
 
 **GEN-6.9.4.2**
-Within Level One wrestling actions, only the opponent's arm may be manipulated. The opponent's head, body, and legs may not be manipulated in this category.
+Within Level One wrestling actions, only manipulation of the opponent's hand or weapon by hand is permitted. Manipulation of the opponent's head, body, or legs is not permitted within this category.
 
 **GEN-6.9.4.3**
-Twisting, jerking, or yanking the opponent's hand is prohibited. Only a single controlled push or pull, or impeding the arm by pinning it, is permitted.
+Twisting, jerking, or yanking the opponent's sword or arm is prohibited. Only a single controlled push or pull, or impeding the arm by pinning it, is permitted.
 
 **GEN-6.9.4.4**
-Grabbing the opponent's momentarily neutralised blade is permitted. A point may be awarded only if the blade grab is brief and is immediately followed by a hit with a weapon. If no hit is scored as a result of the blade grab, the Referee stops the bout without awarding a point. If the fencer initiating the grappling action has not first neutralised the opponent's weapon and is hit, the opponent is awarded the point.
+Grabbing the opponent's momentarily neutralised blade is permitted. A point may be awarded only if the brief hand-grab of the blade is immediately followed by a hit with a weapon or a disarming action (ref: see GEN-6.9.4.6).
 
-A valid hitting action must be initiated no later than the moment the arm or weapon is controlled. When the Referee observes the control action, they stop the bout; actions initiated after the bout is stopped must be annulled. These actions belong to first-group disciplinary offences (valid afterblows may be initiated during the time between perception of the preceding hit and calling "Halt!").
+If no hit can be achieved as a result of grabbing the blade by hand, the Referee stops the bout and awards no point. If the fencer initiating the wrestling action has not first neutralised the opponent's weapon and is hit, the opponent must be awarded the point.
+
+A valid hitting action may be initiated no later than the moment the arm or weapon is controlled. When the Referee perceives the control action, they stop the bout; actions initiated after the bout is stopped must be declared invalid. These actions belong to the first group of disciplinary offences (valid afterblows may be initiated during the time between perception of the preceding hit and calling "Halt!").
 
 **GEN-6.9.4.5**
 Level One wrestling actions cannot score points; they may only facilitate the fencer's own hit or prevent a hit from the opponent. (Disarming actions are exceptions.)
@@ -522,7 +524,9 @@ When only Level One (light) wrestling actions are permitted in a bout, the fence
 <span id="GEN-6.9.5"></span>
 
 **GEN-6.9.5.1**  
-A Level Two (heavy) wrestling action is any close-quarter action not performed with the weapon (techniques performed with the hands, feet, head, etc.; holds; disarms; strikes), or a weapon action intended to manipulate the opponent's body parts instead of scoring a direct hit, if it does not fall within the Level One (light) wrestling actions category. If either opponent did not consent to wrestling in the bout, initiating any Level Two wrestling action is a first-group offence. The Referee applies the penalties prescribed in [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], and [DIS-4.1.18].
+Except for Level One wrestling actions, any close-quarter action performed through bodily contact, gripping, or restricting the opponent's movement with a weapon, or manipulating their body parts, instead of delivering a direct hit with the weapon, is considered a Level Two (heavy) wrestling action (techniques performed with the hands, feet, head, etc.; holds; and disarms executed from them).
+
+If either opponent did not consent to wrestling in the bout, the initiator of any Level Two wrestling action commits a first-group disciplinary offence, and the Referee applies the penalties prescribed in [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], and [DIS-4.1.18].
 
 **GEN-6.9.5.2**  
 The Referee may stop the bout after prolonged unsuccessful close quarters or wrestling (at the Referee's discretion).
