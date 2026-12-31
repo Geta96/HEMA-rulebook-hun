@@ -26,9 +26,9 @@ To change their grip, a fencer may release the weapon with their primary hand an
 A fencer may use the following weapon combinations at the same time:
 - One one-handed weapon.
 - Two one-handed weapons.
-- Three one-handed weapons (in special cases, if they can be held safely; for example, a basket-hilted sword in the right hand, a shield strapped to the left forearm, and a dagger held in the left hand).
+- Three one-handed weapons (in special cases, if they can be held safely; for example, a basket-hilted sword in the right hand, a shield strapped to the left forearm, and a dagger held in the left hand, or if the fencer has a free hand and can therefore draw a dagger from the belt).
 - One two-handed weapon.
-- One two-handed weapon and one one-handed weapon (a special case, for example, using a longsword or hand-and-a-half sword with a shield, or a longsword with a dagger, provided the fencer can hold both safely). A fencer may change how they hold their weapons during a bout (for example, taking a longsword in one hand), as this does not count as a weapon change.
+- One two-handed weapon and one one-handed weapon (a special case, for example, using a longsword or hand-and-a-half sword with a shield, or a longsword with a dagger, provided the fencer can hold/carry both safely). A fencer may change how they hold their weapons during a bout (for example, taking a longsword in one hand or drawing a dagger), as this does not count as a weapon change.
 
 **MIX-1.1.7**
 Accidentally dropping a weapon (excluding the deliberate putting down of a secondary weapon under MIX-1.2.4) is a first-group offence (yellow card on the first offence, red card on subsequent offences; cf. [DIS-4.1.9]–[DIS-4.1.10]), and the Referee immediately calls "Halt!" (cf. [GEN-6.9.2.9]).
@@ -43,7 +43,7 @@ Deliberately dropping or throwing a weapon during the fencing phrase is a Second
 When registering for the competition, each fencer must declare their primary weapon style (primary weapon), which may not be changed during the competition. This may be a one- or two-handed weapon. Even weapons traditionally used as secondary weapons may be declared as a primary weapon (for example, a buckler, parrying dagger, or cloak).
 
 **MIX-1.2.2**
-Fencers must use their primary weapon in every bout of the competition, except in the case specified in [MIX-1.2.6] (where the primary weapon malfunctions and cannot be replaced, and the fencer continues with a secondary weapon capable of scoring points).
+Fencers must use their primary weapon in every bout of the competition. A short blade (dagger) as a primary weapon may be used only while drawn and held in hand; merely carrying it on clothing or in a belt does not constitute use of the weapon. An exception applies in the case specified in [MIX-1.2.6], where the primary weapon malfunctions and cannot be replaced and the fencer continues with a secondary weapon capable of scoring points.
 
 **MIX-1.2.3**
 In addition to their primary weapon, a fencer may have secondary weapons, which may be one- or two-handed. A fencer may change their secondary weapon between bouts, but not during the same bout.
@@ -93,7 +93,7 @@ Weapons without blades (for example, shields or cloaks) cannot score points; the
 Weapons may not be thrown (cf. [GEN-6.16.1]). If this rule is violated, any hit scored by the offending fencer must be annulled and they must receive a Second-Group penalty (red card; cf. [DIS-4.1.11], [DIS-4.1.18] / 2.1). In cases of deliberate brutality or endangerment, the offence belongs to the Fourth-Group category. Dropping a weapon is penalised in accordance with [MIX-1.1.7]-[MIX-1.1.7.1].
 
 **MIX-1.3.7**
-**One-handed weapons with short blades (blade length of 50 cm or less):** Unlike the rule in MIX-1.3.1, these weapons may only be used to thrust; striking and cutting are prohibited. As the basket and crossguard are very close to the blade's cutting edge, an attack with the edge would be dangerous. A valid hit may only be scored with the point; contact with the edge or flat does not score a point.
+**One-handed weapons with short blades (daggers, blade length of 50 cm or less):** Unlike the rule in MIX-1.3.1, these weapons may only be used to thrust, whether they are made of metal or rubber; striking and cutting are prohibited. As the basket and crossguard are very close to the blade's cutting edge, an attack with the edge would be dangerous. A valid hit may only be scored with the point; contact with the edge or flat does not score a point.
 
 **MIX-1.3.7.1**
 Deliberate or dangerous execution of a strike or cut is a First-Group offence (cf. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]); in cases of dangerous, violent, or vindictive action, it is a Second-Group offence (cf. [DIS-4.1.11], [DIS-4.1.18] / 2.4). Any hit scored in this manner is annulled (cf. [DIS-4.1.15]).
@@ -340,7 +340,7 @@ Weapons must be used in the condition designed by the manufacturer; altering the
 - **Weight:** 700–1450 g. 
 
 **MIX-2.2.5.1**
-Short-bladed one-handed weapons (for example, daggers, blade shorter than 50cm) have no lower weight limit. 
+Short-bladed one-handed weapons (for example, daggers, blade length of 50 cm or less) have no lower weight limit and are exempt from the lower 5 cm point-of-balance limit.
 
 **MIX-2.2.5.2**
 For safety in asymmetrical matchups, this overrides the higher longsword mass limits in [GEN-5.2.5.12]–[GEN-5.2.5.13].
@@ -355,6 +355,20 @@ The maximum permitted bending force depends on blade length and the typical char
 
 Blades whose length is exactly at a category boundary must be classified in the shorter category.
 (For example, a 80 cm blade falls into the **medium** category, to which the 15 kg bending-force limit applies.)
+
+**MIX-2.2.7**
+**Carrying and drawing Short Blades**
+
+Short-bladed one-handed weapons may be held in hand at the start of the bout or attached to clothing and drawn during the bout.
+
+**MIX-2.2.7.1**
+A short-bladed one-handed weapon (a dagger, with a blade length of 50 cm or less) may be held in hand or carried tucked into a belt or otherwise attached to clothing. The attachment must be secure enough that the weapon cannot fall out accidentally. No other type of weapon may be carried attached to clothing.
+
+**MIX-2.2.7.2**
+The fencer may draw the weapon with their free hand or release a two-handed weapon with their rear hand to draw it. No other weapon may be thrown or dropped to free the hand. If the weapon falls out or is lost while being drawn, it is treated as an accidental weapon drop governed by [MIX-1.1.7].
+
+**MIX-2.2.7.3**
+A fencer may also draw a short blade worn by the opponent, provided they have a free hand and do not need to drop a weapon to do so. This does not constitute disarming. Fencers must continue to score points with their weapons.
 
 ### Parrying weapon specifications
 <span id="MIX-2.3"></span>

@@ -26,9 +26,9 @@ A markolaton való fogásváltás céljából a vívó elengedheti a fegyvert a 
 Egy vívó egyidejűleg a következő fegyverkombinációkat használhatja:  
 - Egy darab egykezes fegyver.  
 - Két darab egykezes fegyver.  
-- Három darab egykezes fegyver (különleges esetekben, ha biztonságosan foghatók; pl. kosaras kard a jobb kézben, az alkarra szíjazott pajzs a bal karon, miközben a bal kéz egy tőrt is fog).  
+- Három darab egykezes fegyver (különleges esetekben, ha biztonságosan foghatók; pl. kosaras kard a jobb kézben, az alkarra szíjazott pajzs a bal karon, miközben a bal kéz egy tőrt is fog, vagy mivel keze szabad a vívónak megvan a lehetősége a tőr övből való kihúzására)
 - Egy darab kétkezes fegyver.  
-- Egy darab kétkezes fegyver és egy darab egykezes fegyver (különleges eset, pl. hosszúkard vagy másfélkezes kard pajzzsal együtt használva; vagy hosszúkard egy tőrrel, amennyiben a vívó mindkettőt biztonságosan tudja tartani). A fegyverek megfogása a mérkőzés közben változtatható (pl. hosszúkard egy kézbe vétele), mivel ez nem minősül fegyvercserének.  
+- Egy darab kétkezes fegyver és egy darab egykezes fegyver (különleges eset, pl. hosszúkard vagy másfélkezes kard pajzzsal együtt használva; vagy hosszúkard egy tőrrel, amennyiben a vívó mindkettőt biztonságosan tudja hordani/tartani). A fegyverek megfogása a mérkőzés közben változtatható (pl. hosszúkard egy kézbe vétele, tőr előhúzása), mivel ez nem minősül fegyvercserének.  
 
 **MIX-1.1.7**  
 A fegyver véletlen elejtése 1. csoportos vétség (első alkalommal sárga, ismételt esetben piros lap; vö. [DIS-4.1.9]–[DIS-4.1.10]), és a bíró azonnal „Állj!” parancsot ad (vö. [GEN-6.9.2.9]).
@@ -43,7 +43,7 @@ A fegyver küzdelem közbeni szándékos elejtése vagy eldobása 2. csoportos v
 A versenyre való jelentkezéskor minden vívó meghatározza a fő fegyverstílusát (elsődleges fegyver), amelyet a verseny során nem változtathat meg. Ezek lehetnek egy- vagy kétkezes fegyverek. Még a hagyományosan kiegészítő fegyverek is számíthatnak fő fegyvernek (pl. buckler/ökölpajzs, hárítótőr, köpeny).  
 
 **MIX-1.2.2**  
-A vívóknak a verseny minden mérkőzésén használniuk kell az elsődleges fegyverüket, kivéve a [MIX-1.2.6] pontban meghatározott esetet (amikor az elsődleges fegyver meghibásodik, és a vívó nem tudja pótolni, és a vívó pontszerzésre alkalmas másodlagos fegyverrel folytatja a küzdelmet).  
+A vívóknak a verseny minden mérkőzésén használniuk kell az elsődleges fegyverüket. Rövid pengét (tőrt) elsődleges fegyverként csak kihúzva, kézben tartva lehet használni; ha a fegyver a ruhán vagy az övön van, de nincs kihúzva, akkor nem tekintendő használatban lévő fegyvernek. Ettől eltérően a [MIX-1.2.6] pontban meghatározott esetben a vívó használhat pontszerzésre alkalmas másodlagos fegyvert, ha az elsődleges fegyver meghibásodik és nem tudja pótolni.
 
 **MIX-1.2.3**  
 A fő fegyver mellett a vívónak lehetnek kiegészítő (másodlagos) fegyverei, amelyek lehetnek egy- vagy kétkezes fegyverek is. A vívó a mérkőzések között megváltoztathatja a másodlagos fegyverét, de egyazon mérkőzés közben nem.  
@@ -93,7 +93,7 @@ A penge nélküli fegyverekkel (pl. pajzs, köpeny) nem lehet pontot elérni; ez
 A fegyvereket tilos eldobni (vö. [GEN-6.16.1]). Az ilyen vétség elkövetése esetén a vétkes vívó által adott találatot meg kell semmisíteni és a második csoportba tartozó büntetéssel (piros lap) kell sújtani; (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.1); szándékos brutalitás vagy veszélyeztetés esetén pedig negyedik csoportba tartozó vétség kategóriájába esik. A fegyver elejtését a [MIX-1.1.7]-[MIX-1.1.7.1] szerint kell büntetni.
 
 **MIX-1.3.7**  
-**Rövid pengéjű egykezes fegyverek (50 cm vagy annál rövidebb penge):** A MIX-1.3.1-től eltérően ezekkel a fegyverekkel kizárólag szúrni szabad, ütni és vágni tilos. Mivel a kosár és a keresztvas túl közel van a penge vágóéléhez, az éllel történő támadás balesetveszélyes lenne. Érvényes találatot kizárólag a penge hegyével lehet elérni; a penge élével vagy lapjával elért érintés nem ér pontot.
+**Rövid pengéjű egykezes fegyverek (tőrök, 50 cm vagy annál rövidebb penge):** A MIX-1.3.1-től eltérően ezekkel a fegyverekkel – fém vagy gumiból készült fegyver esetén egyaránt – kizárólag szúrni szabad, ütni és vágni tilos. Mivel a kosár és a keresztvas túl közel van a penge vágóéléhez, az éllel történő támadás balesetveszélyes lenne. Érvényes találatot kizárólag a penge hegyével lehet elérni; a penge élével vagy lapjával elért érintés nem ér pontot.
 
 **MIX-1.3.7.1**  
 A vágás vagy ütés szándékos vagy veszélyes végrehajtása az első csoportba tartozó vétség (vö. [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), veszélyes, erőszakos vagy rosszindulatú akció esetén pedig második csoportba tartozó vétség (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.4), és az így elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
@@ -337,7 +337,7 @@ A fegyvereket a gyártó által tervezett állapotban kell használni; karakteri
 - **Tömeg:** 700–1450 gramm. 
 
 **MIX-2.2.5.1**  
-A rövid pengéjű egykezes fegyverekre (például tőrökre, penge 50cm-ig) nincs alsó súlyhatár. 
+A rövid pengéjű egykezes fegyverekre (például tőrökre, penge 50 cm-ig) nincs alsó súlyhatár, és nem alkalmazandó az 5 cm-es alsó súlypont-határ.
 
 **MIX-2.2.5.2**  
 Az aszimmetrikus párosítások biztonságáért ez felülírja a [GEN-5.2.5.12]–[GEN-5.2.5.13] pontokban szereplő magasabb hosszúkard-tömeghatárokat.
@@ -352,6 +352,18 @@ A megengedett maximális hajlítóerő a penge hosszához és a tartományba es�
 
 A pontban hossz határra eső pengék esetében a rövidebb kategóriába tartozó fegyvernek kell minősíteni.
 (Például egy 80 cm hosszú penge a **közepes** kategóriába tartozik, és a 15 kg-os hajlítóerő-korlátozás vonatkozik rá.)
+
+**MIX-2.2.7**
+**Rövid pengék hordása és kihúzása**
+
+**MIX-2.2.7.1**
+Rövid pengéjű egykezes fegyver (50 cm-es vagy annál rövidebb penge) kézben tartva vagy övre tűzve (esetleg más módon a ruházathoz rögzítve hordható). A rögzítésnek olyan biztosnak kell lennie, hogy a fegyver véletlenül ne essen ki. Másféle fegyver nem hordható ruhára erősítve.
+
+**MIX-2.2.7.2**
+A kihúzáskor a vívó szabad kezével húzhatja ki a fegyvert, vagy kétkezes fegyvert hátsó kézzel elengedhet a kihúzáshoz. Más fegyvert nem lehet eldobni vagy elejteni azért, hogy a kéz szabaddá váljon. Ha a fegyver kiesik vagy a kihúzás során elveszik, azt a vívó véletlen fegyverelejtésének kell tekinteni, amelyre a [MIX-1.1.7] szabályok vonatkoznak.
+
+**MIX-2.2.7.3**
+Az ellenfél által viselt rövid pengét a vívó is kihúzhatja, feltéve, hogy szabad keze van, és ehhez nem szükséges fegyvert eldobnia. Ez nem minősül lefegyverzésnek. A vívóknak továbbra is fegyvereikkel kell pontot szerezniük.
 
 ### Hárító fegyverek specifikációi  
 <span id="MIX-2.3"></span>  
