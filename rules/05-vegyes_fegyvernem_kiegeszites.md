@@ -49,7 +49,7 @@ A vívóknak a verseny minden mérkőzésén használniuk kell az elsődleges fe
 A fő fegyver mellett a vívónak lehetnek kiegészítő (másodlagos) fegyverei, amelyek lehetnek egy- vagy kétkezes fegyverek is. A vívó a mérkőzések között megváltoztathatja a másodlagos fegyverét, de egyazon mérkőzés közben nem.  
 
 **MIX-1.2.4**  
-Találatok után, mielőtt a bíró a küzdelmet újraindítaná, a vívó jelezheti a bírónak, hogy nem használja tovább a valamelyik kiegészítő fegyverét azon a meccsen. Ugyanazon meccsen belül már nem veheti fel újra kiegészítő fegyvert a lerakott fegyver helyett. 
+Találatok után, mielőtt a bíró a küzdelmet újraindítaná, a vívó jelezheti a bírónak, hogy nem használja tovább valamelyik kiegészítő fegyverét azon a meccsen. Ugyanazon meccsen belül már nem vehet fel újra kiegészítő fegyvert a lerakott fegyver helyett. 
 
 **MIX-1.2.5**  
 Ha egy fegyver a mérkőzés során meghibásodik, a vívó kicserélheti azt egy ugyanolyan stílusú fegyverre (pl. rapírt rapírra, messert messerre). Ha nincs cserefegyver, a maradék fegyverrel kell folytatnia.  
@@ -78,7 +78,7 @@ Eltérő fegyverstílusnak minősül (a csere nem megengedett), például:
 Az egykezes fegyverekkel a penge hegyével, élével, gerincével és lapjával is lehet érvényes találatot elérni.  
 
 **MIX-1.3.2**  
-A kétkezes fegyverekkel a penge hegyével, élével, gerincével, lapjával, valamint kizárólag a markolatgombbal (pommel) lehet érvényes találatot elérni. A markolatgomb alatt kizárólag a markolat végén elhelyezkedő, erre a célra szolgáló markolatgombot kell érteni; amennyiben a fegyver kialakítása miatt nem rendelkezik markolatgombbal, a markolat legvégével hasonló módon lehet találatot adni. A markolatgombbal vagy a markolat legvégével végrehajtott ütés kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [MIX-1.4.4.3]).
+A kétkezes fegyverekkel a penge hegyével, élével, gerincével, lapjával, valamint kizárólag a markolatgombbal (pommel) lehet érvényes találatot elérni. A markolatgomb alatt kizárólag a markolat végén elhelyezkedő, erre a célra szolgáló markolatgombot kell érteni; amennyiben a fegyver kialakítása miatt nem rendelkezik markolatgombbal, a markolat legvégével hasonló módon lehet találatot adni. A markolatgombbal vagy a markolat legvégével végrehajtott ütés kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [MIX-1.4.3.6]).
 
 **MIX-1.3.3**  
 A fegyver szerelékét (keresztvas, kosár, kengyel/hárítóív, hárítógyűrű, csészevédő) elért érintés nem számít érvényes találatnak, és nem ér pontot. Az ilyen érintés a küzdelmet nem állítja meg és az akció folytatódik.
@@ -90,7 +90,7 @@ A fegyver markolatát érő találat érvényesnek számít, ez kézfej találat
 A penge nélküli fegyverekkel (pl. pajzs, köpeny) nem lehet pontot elérni; ezek kizárólag védekezésre, figyelemelterelésre és az ellenfél fegyverének kontrollálására használhatók.  
 
 **MIX-1.3.6**  
-A fegyvereket tilos eldobni (vö. [GEN-6.16.1]). Az ilyen vétség elkövetése esetén a vétkes vívó által adott találatot meg kell semmisíteni és a második csoportba tartozó büntetéssel (piros lap) kell sújtani ; (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.1); szándékos brutalitás vagy veszélyeztetés esetén pedig negyedik csoportba tartozó vétség kategóriájába esik. A fegyver elejtését a [MIX-1.1.7]-[MIX-1.1.7.1] szerint kell büntetni.
+A fegyvereket tilos eldobni (vö. [GEN-6.16.1]). Az ilyen vétség elkövetése esetén a vétkes vívó által adott találatot meg kell semmisíteni és a második csoportba tartozó büntetéssel (piros lap) kell sújtani; (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.1); szándékos brutalitás vagy veszélyeztetés esetén pedig negyedik csoportba tartozó vétség kategóriájába esik. A fegyver elejtését a [MIX-1.1.7]-[MIX-1.1.7.1] szerint kell büntetni.
 
 **MIX-1.3.7**  
 **Rövid pengéjű egykezes fegyverek (50 cm vagy annál rövidebb penge):** A MIX-1.3.1-től eltérően ezekkel a fegyverekkel kizárólag szúrni szabad, ütni és vágni tilos. Mivel a kosár és a keresztvas túl közel van a penge vágóéléhez, az éllel történő támadás balesetveszélyes lenne. Érvényes találatot kizárólag a penge hegyével lehet elérni; a penge élével vagy lapjával elért érintés nem ér pontot.
@@ -123,35 +123,35 @@ A csípő vonala választja el a test és lábtalálatok zónáját.
 **MIX-1.4.3.2**
 A könyék az alkarhoz tartozik, így a könyékvédőre érkező vágások Egyszerű, 1 pontos találatnak minősülnek
 
-(Tipp: A könyékvédőre érkező ütéseknek jellegzetes műanyagos hangja, kétség esetén ez a hang vagy a hiánya is segíthet eldönteni a találat helyét.)
+(Tipp: A könyékvédőre érkező ütéseknek jellegzetes műanyagos hangja van, kétség esetén ez a hang vagy a hiánya is segíthet eldönteni a találat helyét.)
 
 **MIX-1.4.3.3**
 A szemből érkező szúrások a könyékvédő pántja fölött Kiemelt, 2 pontos találatnak minősülnek
 
 (Tipp: A szemből érkező szúrások legtöbbször támadás vonalára merőleges felületen ülnek meg, így a kesztyűn, testen vagy felkaron szoktak megülni. Az alkarra ilyen találatok ritkán esnek. Kétség esetén a bíró ítéljen Kiemelt találatot, a felkarra esést feltételezve.) 
 
-**MIX-1.4.4.1**
+**MIX-1.4.3.4**
 Az egykezes fogással elért találat pontértékét is kizárólag a találati zóna határozza meg; a fogásmód önmagában nem korlátozza 1 pontra. A kétkezes fegyvereket a [MIX-1.1.4] pontnak megfelelően kell tartani.
 
-**MIX-1.4.4.2**
+**MIX-1.4.3.5**
 A kard markolatát ért találat Egyszerű találatnak minősül és 1 pontot ér.
 
-**MIX-1.4.4.3**
+**MIX-1.4.3.6**
 A markolatgombbal való ütés
 
 - kizárólag kétkezes fegyverrel engedélyezett
 - kizárólag az ellenfél maszkjának rostélyán érvényes, amennyiben kontrollált erővel érkezik, vagy a találat jól láthatóan bejelzésre kerül (vö. [MIX-1.3.2])
 - minden esetben Kiemelt találatnak számít és 2 pontot ér
-- a kard markolatát egy kézzel fogva is végrehajtható (például miközben kardot nem fogó kezével támasztja az másik vívó karját, ezzel az egyidejű- vagy utántalálatot akadályozva)
+- a kard markolatát egy kézzel fogva is végrehajtható (például miközben kardot nem fogó kezével támasztja a másik vívó karját, ezzel az egyidejű- vagy utántalálatot akadályozva)
 
-**MIX-1.4.4.4**
+**MIX-1.4.3.7**
 Folytatólagosság elve: ha egy támadás folyamatosan tovább halad egy magasabb értékű találati zónára, például a kézről a testre csúszik, a magasabb, 2 pontos értéket kell figyelembe venni.
 
-**MIX-1.4.4.5**
+**MIX-1.4.3.8**
 Amennyiben a vezető bíró úgy ítéli meg, hogy egy magasabb értékű találati zónát akaratlanul egy alacsonyabb értékűvel védenek, a Kiemelt (magasabb pontértékű) zónát értékeli. Ezen szabály utánakciókra is érvényes.
 (Példa: Érvényes eredeti találat után az eredeti találatot elért vívó feje fölé emeli a karjait és kardját, hogy egy esetleges felülről függőlegesen érkező találatot védjen, viszont az utánakció vízszintesen halad fejmagasságban és karon találja. Ilyenkor a bíró ítélheti úgy, hogy az eredeti találatot elért vívó érvénytelenítette az utántalálatot a Kiemelt találati zóna takarásával és ítélheti érvényesnek az utánakciót. - Ha a karddal végrehajtott, egyébként szabályos védelmi mozdulat úgynevezett „rossz hárításhoz” vezet, az nem minősül a prioritást élvező célzóna fedezésének.)
 
-**MIX-1.4.4.6**
+**MIX-1.4.3.9**
 Amennyiben a vívó rendellenes mozdulattal vagy szándékosan takarja el egy találati felületét és ilyen mozdulat segítségével találatot szerez, azt érvényteleníteni kell és első csoportba tartozó vétségnek minősül [GEN-6.8.2]
 
 Példa: 
@@ -439,7 +439,7 @@ Mozgó penge üres kézzel történő megfogása, megütése vagy hárítása (c
 A birkózás nem megengedett (Kettes szintű birkózó akció; a [GEN-6.3.1]-től eltérően a felek nem egyezhetnek meg ennek engedélyezésében), de egy pillanatra megfogható a másik vívó karja a találat könnyítése és/vagy védelem céljából (Első szintű birkózó akció). Kettes szintű birkózó akció kezdeményezése 1. csoportos vétség (vö. [GEN-6.9.3.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18] / 1.11), és a vétkes vívó találatát érvényteleníteni kell (vö. [DIS-4.1.15]). Amennyiben a megengedett karfogás után nem születik szinte azonnal találat, a vezetőbírónak meg kell állítania a csörtét. A másik kezét csavarni, rántani vagy rángatni tilos. Kizárólag egyetlen kontrollált tolás, húzás vagy a kar lefogás általi akadályozás engedélyezett.
 
 **MIX-2.4.7**  
-A bíró karfogás esetében azonnal megállítja a küzdelmet. Az „Állj" parancs kiadása előtti (a bíró észlelése és a parancs kiadása előtti) és legkésőbb a kar vagy fegyver kontrolljának pillanatában induló találati akció tekinthető érvényesnek.
+A megengedett karfogás rövid ideig folyamatban maradhat a „szinte azonnali” találatig. Ha ilyen találat nem születik, a vezetőbíró megállítja a küzdelmet. Az „Állj" parancs kiadása előtti (a bíró észlelése és a parancs kiadása előtti) és legkésőbb a kar vagy fegyver kontrolljának pillanatában induló találati akció tekinthető érvényesnek.
 
 ## Vétségek és büntetések kiegészítő táblázata
 <span id="MIX-3"></span>

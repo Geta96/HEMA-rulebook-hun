@@ -78,7 +78,7 @@ The following are examples of different weapon styles (replacement is not permit
 With one-handed weapons, a valid hit may be scored with the point, edge, spine, or flat of the blade.
 
 **MIX-1.3.2**
-With two-handed weapons, a valid hit may be scored with the point, edge, spine, or flat of the blade, and with the pommel only. The pommel means only the purpose-made pommel at the end of the grip; if the weapon's construction does not include a pommel, a hit may be scored in the same way with the very end of the grip. Strikes with the pommel or the end of the grip are only valid on the front mesh of the opponent's mask, provided they are delivered with controlled force or clearly indicated (cf. [MIX-1.4.4.3]).
+With two-handed weapons, a valid hit may be scored with the point, edge, spine, or flat of the blade, and with the pommel only. The pommel means only the purpose-made pommel at the end of the grip; if the weapon's construction does not include a pommel, a hit may be scored in the same way with the very end of the grip. Strikes with the pommel or the end of the grip are only valid on the front mesh of the opponent's mask, provided they are delivered with controlled force or clearly indicated (cf. [MIX-1.4.3.6]).
 
 **MIX-1.3.3**
 Contact with a weapon's fittings (crossguard, basket, knucklebow, parrying ring, or cup guard) is not a valid hit and scores no points. Such contact does not stop the bout; the action continues.
@@ -130,13 +130,13 @@ Thrusts arriving from the front above the strap of the elbow protector are consi
 
 (Tip: Thrusts arriving from the front usually land on a surface perpendicular to the line of attack, thus they tend to land on the glove, torso, or upper arm. Such hits rarely fall on the forearm. In case of doubt, the Referee should award a Priority hit, assuming it landed on the upper arm.)
 
-**MIX-1.4.4.1**
+**MIX-1.4.3.4**
 The value of a hit delivered with a one-handed grip is determined by the target zone; the grip alone does not limit it to 1 point. Two-handed weapons must be held in accordance with [MIX-1.1.4].
 
-**MIX-1.4.4.2**
+**MIX-1.4.3.5**
 A hit to the hilt of the sword is considered a Simple hit and is worth 1 point.
 
-**MIX-1.4.4.3**
+**MIX-1.4.3.6**
 A strike with the pommel
 
 - is permitted only with a two-handed weapon
@@ -144,15 +144,15 @@ A strike with the pommel
 - is always considered a Priority hit and is worth 2 points
 - can also be executed while holding the sword hilt with one hand (for example, while using the non-sword hand to support the other fencer's arm, thereby preventing a simultaneous hit or afterblow)
 
-**MIX-1.4.4.4**
+**MIX-1.4.3.7**
 Principle of continuity: If an attack slides continuously to a higher-value zone (e.g., slides from the hand to the torso), the higher point value (2 points) must be considered.
 
-**MIX-1.4.4.5**
+**MIX-1.4.3.8**
 If the Head Referee judges that a higher-value target zone is unintentionally defended with a lower-value one, the Priority (higher point value) zone is awarded. This rule also applies to afterblows.
 
 (Example: After a valid original hit, the fencer who scored the original hit raises their arms and sword above their head to defend against a potential vertically descending hit, but the afterblow travels horizontally at head height and hits the arm. In this case, the Referee may judge that the fencer who scored the original hit invalidated the afterblow by covering the Priority target zone, and may award the afterblow as valid. Attempting a valid defensive action with the sword which results in a mal-parry does not qualify as covering the Priority target zone.)
 
-**MIX-1.4.4.6**
+**MIX-1.4.3.9**
 If a fencer covers a target area with an irregular movement or intentionally conceals it and then scores a hit using that movement, the hit must be annulled and the action is classified as a Group 1 offence [GEN-6.8.2].
 
 Examples:
@@ -442,7 +442,7 @@ A fencer may grip a stationary, bound (non-moving) weapon at the following locat
 Wrestling is not permitted (Level 2 wrestling action; unlike [GEN-6.3.1], fencers may not agree to allow it), but a fencer may momentarily grab the other fencer's arm to facilitate a hit and/or for defence (Level 1 wrestling action). Initiating any Level 2 wrestling action is a first-group offence (cf. [GEN-6.9.3.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18] / 1.11), and any hit scored by the fencer at fault is annulled (cf. [DIS-4.1.15]). If a permitted arm grab is not followed by a hit almost immediately, the Head Referee must stop the bout. Twisting, jerking, or yanking the opponent's hand is prohibited. Only a single controlled push or pull, or impeding the arm by pinning it, is permitted.
 
 **MIX-2.4.7**
-In the case of an arm grab, the Referee stops the bout immediately. A valid hitting action must begin before the Referee calls "Halt!" (after the Referee notices the action but before issuing the command), and no later than the moment the arm or weapon is controlled.
+A permitted arm grab may continue briefly until an almost-immediate hit follows. If no such hit occurs, the Head Referee stops the bout. A valid hitting action must begin before the Referee calls "Halt!" (after the Referee notices the action but before issuing the command), and no later than the moment the arm or weapon is controlled.
 
 ## Offences and penalties extension
 <span id="MIX-3"></span>
