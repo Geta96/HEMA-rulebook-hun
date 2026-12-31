@@ -696,7 +696,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>2.1  
       </td>  
-      <td>Fegyver szándékos elejtése a vívómenet során; fegyver eldobása (köpeny kivételével) *
+      <td>Fegyver szándékos elejtése a vívómenet során; fegyver eldobása *
       </td>  
       <td>  
       </td>  
@@ -827,7 +827,7 @@ A táblázat célja a megfelelő összefoglalás: nem helyettesíti a vonatkozó
     <tr>  
       <td>4.1  
       </td>  
-      <td>Szándékos brutalitás. Ellenfél fejre dobása *. Nyakcsavarás és kisízületi feszítő technikák. * Veszélyes feszítőfogás teljes alkalmazása előtt a feladásra való felszólítás elmulasztása (mindkét versenyző büntethető, az áldozat is, ha nem adta meg magát). Fegyver (köpeny kivételével) szándékos brutalitással vagy veszélyeztetéssel történő eldobása *
+      <td>Szándékos brutalitás. Ellenfél fejre dobása *. Nyakcsavarás és kisízületi feszítő technikák. * Veszélyes feszítőfogás teljes alkalmazása előtt a feladásra való felszólítás elmulasztása (mindkét versenyző büntethető, az áldozat is, ha nem adta meg magát). Fegyver szándékos brutalitással vagy veszélyeztetéssel történő eldobása *
       </td>  
       <td>  
       </td>  

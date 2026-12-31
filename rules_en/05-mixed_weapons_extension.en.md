@@ -34,7 +34,7 @@ A fencer may use the following weapon combinations at the same time:
 Accidentally dropping a weapon (excluding the deliberate putting down of a secondary weapon under MIX-1.2.4) is a first-group offence (yellow card on the first offence, red card on subsequent offences; cf. [DIS-4.1.9]–[DIS-4.1.10]), and the Referee immediately calls "Halt!" (cf. [GEN-6.9.2.9]).
 
 **MIX-1.1.7.1**
-Deliberately dropping or throwing a weapon (except for Cloaks) during the fencing phrase is a Second-Group offence (immediate red card; cf. [GEN-7.6.4], [DIS-4.1.11]). In particular, if the fencer deliberately throws the sword at their opponent, the Referee, or another participant, or in their direction, thereby endangering others, this constitutes a Fourth-Group offence.
+Deliberately dropping or throwing a weapon during the fencing phrase is a Second-Group offence (immediate red card; cf. [GEN-7.6.4], [DIS-4.1.11]). In particular, if the fencer deliberately throws the sword at their opponent, the Referee, or another participant, or in their direction, thereby endangering others, this constitutes a Fourth-Group offence.
 
 ### Weapon combination rules
 <span id="MIX-1.2"></span>
@@ -58,19 +58,18 @@ If a weapon malfunctions during a bout, the fencer may replace it with a weapon 
 If a fencer cannot replace their primary weapon within the replacement time limit of up to 5 minutes allowed by the Referee (cf. [GEN-5.2.4]), they may continue fighting with their secondary weapon, provided it can score points. If they have no weapon capable of scoring and cannot obtain a replacement of their original weapon style within the time limit, the general rules apply (cf. [GEN-5.2.4], [GEN-6.12]): the fencer may not continue the bout (and may be excluded from the event), their opponent is declared the winner, and the score is recorded in accordance with [GEN-6.12].
 
 **MIX-1.2.7**
-**Changing a weapon within the same weapon style:** The primary weapon style may not be changed during the competition (see MIX-1.2.1), and the secondary weapon may only be changed between bouts (see MIX-1.2.3). Two weapons are considered to be of the same weapon style if their general designation (rapier, sabre, etc.), blade type (straight or curved), length, and weight are the same within a 10% tolerance. A difference in the grip or guard construction alone does not make them different weapon styles, as long as the weapon construction requires the same level of glove protection (cf. [MIX-2.1]).
+**Weapon replacement within the same weapon style:** The primary weapon style may not be changed during the competition (see [MIX-1.2.1]), and the secondary weapon may only be changed between bouts (see [MIX-1.2.3]). Two weapons are considered to be of the same weapon style if their general designation (rapier, sabre, etc.), blade type (straight or curved), length, and weight match within a 10% tolerance; a difference in grip or guard (hilt) construction alone does not constitute a different weapon style, provided that the weapon's hilt construction requires the same level of glove protection (cf. [MIX-2.1]).
 
 The following are examples of weapons of the same style (replacement is permitted):
 - Swept-hilt rapier ↔ cup-hilt rapier.
-- Straight one-handed sidesword with a knucklebow and side rings ↔ straight one-handed sidesword with simple finger rings—the only difference is the guard construction.
+- Straight one-handed sidesword with a knucklebow and side rings ↔ straight one-handed sidesword with simple finger rings – the only difference is the guard construction, but both require the same level of glove protection.
+- Longsword with a crossguard ↔ longsword with a crossguard and side rings.
 
 The following are examples of different weapon styles (replacement is not permitted):
 - Katana ↔ sabre.
 - Longsword ↔ okatana/nodachi.
 - Knucklebow cavalry sabre ↔ bowl-hilt sabre.
 - Sidesword ↔ rapier.
-
-In borderline cases, the Head Referee may decide whether to allow the replacement based on the logic of the ruleset.
 
 ### Method of scoring a hit and valid target
 <span id="MIX-1.3"></span>
@@ -91,7 +90,7 @@ A hit to the weapon grip is valid and has the same value as a hit to the back of
 Weapons without blades (for example, shields or cloaks) cannot score points; they may only be used for defence, distraction, and controlling the opponent's weapon.
 
 **MIX-1.3.6**
-Weapons may not be thrown (cf. [GEN-6.16.1]). The only exception is a cloak, which may be thrown to distract the opponent. If this rule is violated, any hit scored by the offending fencer must be annulled and they must receive a Second-Group penalty (red card; cf. [DIS-4.1.11], [DIS-4.1.18] / 2.1). In cases of deliberate brutality or endangerment, the offence belongs to the Fourth-Group category. Dropping a weapon is penalised in accordance with [MIX-1.1.7]-[MIX-1.1.7.1].
+Weapons may not be thrown (cf. [GEN-6.16.1]). If this rule is violated, any hit scored by the offending fencer must be annulled and they must receive a Second-Group penalty (red card; cf. [DIS-4.1.11], [DIS-4.1.18] / 2.1). In cases of deliberate brutality or endangerment, the offence belongs to the Fourth-Group category. Dropping a weapon is penalised in accordance with [MIX-1.1.7]-[MIX-1.1.7.1].
 
 **MIX-1.3.7**
 **One-handed weapons with short blades (blade length of 50 cm or less):** Unlike the rule in MIX-1.3.1, these weapons may only be used to thrust; striking and cutting are prohibited. As the basket and crossguard are very close to the blade's cutting edge, an attack with the edge would be dangerous. A valid hit may only be scored with the point; contact with the edge or flat does not score a point.
@@ -388,8 +387,34 @@ If one of the two parrying weapons can be attached to the forearm (for example, 
 **Cloak:**
 - **Material:** Heavy, durable fabric capable of deflecting cuts (weights sewn into it or hard/sharp objects may not be attached).
 - **Maximum length:** 150 cm
+
+**MIX-2.3.7.1**
+A longsword-level glove must be worn on the hand holding the cloak, even if a more mobile glove (for example, a sabre-level glove) is permitted on the other hand holding the weapon because of the weapon's fittings.
+
+**MIX-2.3.7.2**
+A cloak may not be thrown to distract or impede the opponent. (Slip hazard.) 
+
+**MIX-2.3.7.3**
 A cloak cannot score points; it may only be used for defence, distraction, and controlling the opponent's weapon.
-A cloak may be thrown to distract and impede the opponent.
+
+The cloak's part that is
+- wrapped around the forearm can only parry or control momentarily stationary blades. It cannot be used to parry blades that are attacking.
+- the hanging freely can parry and control stationary, moving and attacking blades as well.
+
+**MIX-2.3.7.4**
+Hits received on the cloak count as parries if:
+- the sword touches only the freely hanging part of the cloak;
+- the sword is impeded in the cloak in a way that it cannot deliver meaningful attacks;
+- the sword lightly or glancingly touches the cloak wrapped thickly around the forearm;
+- the hand wrapped in cloak deflects or controls the opponent's stationary blade.
+
+Hits received on the cloak do not count as parries if:
+- the cloak does not stop the attack and the fencer is hit through the cloak (for example, a thrust first passes through the cloak and then reaches the fencer's torso).
+- the fencer recieves a hit on his forearm that is wrapped in the cloak.
+- the fencer substitutes a valid target area with his cloak wrapped around his forearm. 
+
+**MIX-2.3.7.5**
+If the portion of the cloak wrapped thickly around the forearm deflects/controls a moving (cutting or thrusting) weapon, or covers a valid target area with that part, the action constitutes a first-group offence (cf. [GEN-6.8.2], [DIS-4.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18] / 1.3), and any hit scored by the offending fencer in connection with it must be annulled (cf. [DIS-4.1.15]). Furthermore, if a properly initiated attack fails to reach the covered target area because of the covering, the opponent must be awarded the point value of the covered target area (2 points for a priority area; 1 point for a simple area).
 
 ### Rules for the unarmed hand
 <span id="MIX-2.4"></span>
@@ -500,7 +525,7 @@ This table supplements the general table of offences and penalties in [DIS-4.1.1
     </tr>
     <tr>
       <td>MIX-2.2</td>
-      <td>Throwing a weapon (except a cloak) *</td>
+      <td>Throwing a weapon *</td>
       <td>MIX-1.3.6</td>
     </tr>
     <tr>
@@ -519,7 +544,7 @@ This table supplements the general table of offences and penalties in [DIS-4.1.1
     </tr>
     <tr>
       <td>MIX-4.1</td>
-      <td>Throwing a weapon (except a cloak) with deliberate brutality or endangerment *</td>
+      <td>Throwing a weapon with deliberate brutality or endangerment *</td>
       <td>MIX-1.1.7.1, MIX-1.3.6</td>
       <td colspan="3" bgcolor="#787878">BLACK</td>
     </tr>

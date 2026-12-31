@@ -34,7 +34,7 @@ Egy vívó egyidejűleg a következő fegyverkombinációkat használhatja:
 A fegyver véletlen elejtése 1. csoportos vétség (első alkalommal sárga, ismételt esetben piros lap; vö. [DIS-4.1.9]–[DIS-4.1.10]), és a bíró azonnal „Állj!” parancsot ad (vö. [GEN-6.9.2.9]).
 
 **MIX-1.1.7.1**
-A fegyver küzdelem közbeni szándékos elejtése vagy eldobása (Köpeny kivételével) 2. csoportos vétség (azonnali piros lap; vö. [GEN-7.6.4], [DIS-4.1.11]). Adott esetben, ha szándékoltan ellenfelének, a bírónak vagy egyéb résztvevőknek vagy az ő irányukba dobja a kardját a vívó ezzel másokat veszélyeztetve az a 4. csoportos vétségek kategóriába tartozó büntetést von maga után.
+A fegyver küzdelem közbeni szándékos elejtése vagy eldobása 2. csoportos vétség (azonnali piros lap; vö. [GEN-7.6.4], [DIS-4.1.11]). Adott esetben, ha szándékoltan ellenfelének, a bírónak vagy egyéb résztvevőknek vagy az ő irányukba dobja a kardját a vívó ezzel másokat veszélyeztetve az a 4. csoportos vétségek kategóriába tartozó büntetést von maga után.
 
 ### Fegyverkombinációs szabályok
 <span id="MIX-1.2"></span>  
@@ -62,15 +62,14 @@ Ha a vívó a bíró által biztosított, legfeljebb 5 perces csereidőn belül 
 
 Azonos fegyverstílusnak minősül (a csere megengedett), például:  
 - Szalagos (swepthilt) rapír ↔ Kosaras (cuphilt) rapír.  
-- Egyenes egykezes oldalkard (sidesword) kengyellel és oldalgyűrűkkel ↔ egyenes egykezes oldalkard egyszerű ujjgyűrűkkel – a különbség csak a kézvédő szerelékében van.  
+- Egyenes egykezes oldalkard (sidesword) kengyellel és oldalgyűrűkkel ↔ egyenes egykezes oldalkard egyszerű ujjgyűrűkkel – a különbség csak a kézvédő szerelékében van, de ugyanolyan kézvédelmet igényel a kettő fegyver.  
+- Hosszúkard keresztvassal ↔ hosszúkard keresztvassal és oldalgyűrűvel
 
 Eltérő fegyverstílusnak minősül (a csere nem megengedett), például:  
 - Katana ↔ szablya.  
 - Hosszúkard ↔ okatana / nodachi.  
 - Kengyeles (knucklebow) huszárszablya ↔ kosaras (bowlhilt) szablya.  
 - Oldalkard (sidesword) ↔ rapír.  
-
-Határesetekben a vezetőbíró a szabályrendszer logikája alapján döntheti el, hogy engedélyezi-e a cserét.
 
 ### A találatadás módja és érvényes találati felület  
 <span id="MIX-1.3"></span>  
@@ -91,7 +90,7 @@ A fegyver markolatát érő találat érvényesnek számít, ez kézfej találat
 A penge nélküli fegyverekkel (pl. pajzs, köpeny) nem lehet pontot elérni; ezek kizárólag védekezésre, figyelemelterelésre és az ellenfél fegyverének kontrollálására használhatók.  
 
 **MIX-1.3.6**  
-A fegyvereket tilos eldobni (vö. [GEN-6.16.1]). Ez alól az egyetlen kivétel a köpeny, amely eldobható az ellenfél zavarása céljából. Az ilyen vétség elkövetése esetén a vétkes vívó által adott találatot meg kell semmisíteni és a második csoportba tartozó büntetéssel (piros lap) kell sújtani ; (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.1); szándékos brutalitás vagy veszélyeztetés esetén pedig negyedik csoportba tartozó vétség kategóriájába esik. A fegyver elejtését a [MIX-1.1.7]-[MIX-1.1.7.1] szerint kell büntetni.
+A fegyvereket tilos eldobni (vö. [GEN-6.16.1]). Az ilyen vétség elkövetése esetén a vétkes vívó által adott találatot meg kell semmisíteni és a második csoportba tartozó büntetéssel (piros lap) kell sújtani ; (vö. [DIS-4.1.11], [DIS-4.1.18] / 2.1); szándékos brutalitás vagy veszélyeztetés esetén pedig negyedik csoportba tartozó vétség kategóriájába esik. A fegyver elejtését a [MIX-1.1.7]-[MIX-1.1.7.1] szerint kell büntetni.
 
 **MIX-1.3.7**  
 **Rövid pengéjű egykezes fegyverek (50 cm vagy annál rövidebb penge):** A MIX-1.3.1-től eltérően ezekkel a fegyverekkel kizárólag szúrni szabad, ütni és vágni tilos. Mivel a kosár és a keresztvas túl közel van a penge vágóéléhez, az éllel történő támadás balesetveszélyes lenne. Érvényes találatot kizárólag a penge hegyével lehet elérni; a penge élével vagy lapjával elért érintés nem ér pontot.
@@ -366,7 +365,7 @@ A pajzs struktúrájának anyaga lehet: acél, fa, kemény műanyag. A pajzsot o
 - **Maximális tömeg:** 3 kg
 
 **MIX-2.3.2**  
-A pajzzsal nem lehet pontot szerezni, és a pajzzsal történő ütés tilos. A pajzzsal való ütés 2. csoportos vétség (azonnali piros lap; vö. [DIS-4.1.11], [DIS-4.1.18] / 2.4), és az ezzel összefüggésben elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
+A pajzzsal nem lehet pontot szerezni, és a pajzzsal történő ütés tilos. A pajzzsal való ütés Második csoportos vétség (azonnali piros lap; vö. [DIS-4.1.11], [DIS-4.1.18] / 2.4), és az ezzel összefüggésben elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]).
 
 **MIX-2.3.3**  
 **Pajzzsal végzett tolás:** A pajzzsal a kard vagy az ellenfél keze eltolható, az ezekkel történő ütés azonban tilos (vö. [MIX-2.3.2]). A pajzzsal az ellenfél testének tolása nem megengedett; ennek megszegése 1. csoportos vétség (vö. [GEN-6.5.2], [DIS-4.1.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18]), és a vétkes vívó találatát érvényteleníteni kell (vö. [DIS-4.1.15]).
@@ -385,8 +384,34 @@ Amennyiben a két hárítófegyver egyike alkarra erősíthető (pl. alkarra sz�
 **Köpeny:**  
 - **Anyaga:** Nehéz, tartós szövet, amely képes eltéríteni a vágásokat (bevarrt súlyok vagy kemény/éles tárgyak nem rögzíthetők rá).  
 - **Maximális hossz:** 150 cm  
+
+**MIX-2.3.7.1** 
+A köpenyt tartó kézen hosszúkard szintű kesztyű viselése kötelező akkor is, ha a másik, fegyvert tartó kézen a fegyver szereléke miatt mobilisabb (pl. szablya szintű) kesztyű is engedélyezett. 
+
+**MIX-2.3.7.2** 
+A köpeny nem dobható el az ellenfél zavarása és akadályozása céljából. (Csúszásveszély)
+
+**MIX-2.3.7.3** 
 A köpennyel nem lehet pontot szerezni; kizárólag védekezésre, figyelemelterelésre és az ellenfél fegyverének kontrollálására használható. 
-A köpeny eldobható az ellenfél zavarása és akadályozása céljából.  
+
+A köpenynek az
+- alkarra tekert része kizárólag pillanatnyilag mozdulatlan pengék hárítására vagy kontrollálására használható. Támadó pengék hárítására nem használható.
+- szabadon lógó része pillanatnyilag mozdulatlan, mozgó és támadó pengék hárítására és kontrollálására is használható.
+
+**MIX-2.3.7.4** 
+A köpenyt ért találatok hárításnak minősülnek, ha
+- kizárólag a köpeny szabadon lógó részét éri a kard.
+- a kard olyan módon akad a köpenybe, hogy nem tud érdemi támadást indítani.
+- A vastagon alkarra tekert köpenyt gyengén vagy súrolva éri el a kard.
+- A köpenyes kéz elüti vagy kontrollálja az ellenfél nem mozgó pengéjét.
+
+A köpenyt ért találatok nem minősülnek hárításnak, ha
+- A köpeny nem állítja meg a támadást és a köpenyen keresztül a vívót is éri a találat  (Például egy szúrás először a köpenyt és utána a vívó törzsét éri.)
+- A vívót a köpenybe tekert alkarján találja a támadás.
+- A vívó a köpeny alkarra tekert részével takarja az érvényes találati felületet.
+
+**MIX-2.3.7.5** 
+A vastagon alkarra tekert köpenyes rész mozgó (vágó vagy szúró) fegyvert üt el vagy ezzel a résszel érvényes találati felületet takar el. Ezen akció Egyes csoportos vétségnek számít. (vö. [GEN-6.8.2], [DIS-4.1]–[DIS-4.1.5], [DIS-4.1.9]–[DIS-4.1.10], [DIS-4.1.18] / 1.3), és a vétkes vívó által ezzel összefüggésben elért találatot érvényteleníteni kell (vö. [DIS-4.1.15]). Továbbá, ha egy szabályosan indított támadás a takarás miatt nem éri el a takart célzónát, az ellenfélnek meg kell ítélni a takart találati felület pontértékét (Kiemelt felület esetén 2 pontot; Egyszerű felület esetén 1 pontot).
 
 ### Üres kézre vonatkozó szabályok  
 <span id="MIX-2.4"></span>  
@@ -497,7 +522,7 @@ Ez a táblázat a [DIS-4.1.18] pontban szereplő általános vétségi és bünt
     </tr>
     <tr>
       <td>MIX-2.2</td>
-      <td>Fegyver eldobása (a köpeny kivételével) *</td>
+      <td>Fegyver eldobása *</td>
       <td>MIX-1.3.6</td>
     </tr>
     <tr>
@@ -516,7 +541,7 @@ Ez a táblázat a [DIS-4.1.18] pontban szereplő általános vétségi és bünt
     </tr>
     <tr>
       <td>MIX-4.1</td>
-      <td>Fegyver eldobása (a köpeny kivételével) szándékos brutalitás vagy veszélyeztetés esetén *</td>
+      <td>Fegyver eldobása szándékos brutalitás vagy veszélyeztetés esetén *</td>
       <td>MIX-1.1.7.1, MIX-1.3.6</td>
       <td colspan="3" bgcolor="#787878">FEKETE</td>
     </tr>

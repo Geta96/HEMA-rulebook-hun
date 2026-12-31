@@ -679,7 +679,7 @@ The table is intended as a convenient summary; it does not replace the text of t
     <tr>  
       <td>2.1  
       </td>  
-      <td>Deliberately dropping a weapon during the fencing phrase; throwing a weapon (except a cloak) *
+      <td>Deliberately dropping a weapon during the fencing phrase; throwing a weapon *
       </td>  
       <td>  
       </td>  
@@ -810,7 +810,7 @@ The table is intended as a convenient summary; it does not replace the text of t
     <tr>  
       <td>4.1  
       </td>  
-      <td>Deliberate brutality. Throwing the opponent onto their head *. Neck-wrenching and small-joint manipulation techniques. * Failing to stop dangerous submission holds before full application (both competitors may be penalised, the victim as well if he/she did not submit). * Throwing the dagger at the opponent in rapier bouts *. Throwing a weapon (except a cloak) with deliberate brutality or endangerment *
+      <td>Deliberate brutality. Throwing the opponent onto their head *. Neck-wrenching and small-joint manipulation techniques. * Failing to stop dangerous submission holds before full application (both competitors may be penalised, the victim as well if he/she did not submit). * Throwing the dagger at the opponent in rapier bouts *. Throwing a weapon with deliberate brutality or endangerment *
       </td>  
       <td>  
       </td>  

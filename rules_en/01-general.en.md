@@ -498,7 +498,7 @@ Actions that restrict the movement of the opponent's arm, hand, or weapon by gri
 Within Level One wrestling actions, only manipulation of the opponent's hand or weapon by hand is permitted. Manipulation of the opponent's head, body, or legs is not permitted within this category.
 
 **GEN-6.9.4.3**
-Twisting, jerking, or yanking the opponent's sword or arm is prohibited. Only a single controlled push or pull, or impeding the arm by pinning it, is permitted.
+On the opponent's sword or arm only a single controlled push or pull, or obstruction by pinning it, is permitted. Twisting, jerking, or yanking is prohibited, such movements must be judged as a first-group offence.
 
 **GEN-6.9.4.4**
 Grabbing the opponent's momentarily neutralised blade is permitted. A point may be awarded only if the brief hand-grab of the blade is immediately followed by a hit with a weapon or a disarming action (ref: see GEN-6.9.4.6).

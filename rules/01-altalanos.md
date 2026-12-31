@@ -503,7 +503,7 @@ Egyes szintű (könnyű) birkózó akciónak minősülnek az ellenfél karjának
 Kizárólag az ellenfél kezének vagy fegyverének, kézzel történő a manipulálása megengedett az Egyes szintű birkózó akciókon belül. Az ellenfél fejének, testének, lábainak a manipulálása ezen a kategórián belül nem megengedett.
 
 **GEN-6.9.4.3**
-Az ellenfél kardját vagy karját csavarni, rántani vagy rángatni tilos. Kizárólag egyetlen kontrollált tolás, húzás vagy a kar lefogás általi akadályozás engedélyezett.
+Az ellenfél kardján vagy karján kizárólag egyetlen kontrollált tolás, húzás vagy a kar lefogás általi akadályozás engedélyezett. Csavarni, rántani vagy rángatni tilos, ilyen mozdulatokat Egyes csoportba tartozó vétségnek kell ítélni.
 
 **GEN-6.9.4.4**
 Az ellenfél pillanatnyilag hatástalanított pengéjének megfogása megengedett. Akkor ítélhető pont, ha a penge kézzeli megfogása futólagos, és azonnal követi a fegyverrel adott találat, vagy lefegyverző akció (ref: lásd GEN-6.9.4.6 ).
